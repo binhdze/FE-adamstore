@@ -1,0 +1,102 @@
+"use client";
+
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Modal, ModalBody } from "@/components/ui/modal";
+import { useTranslations } from "next-intl";
+import { useQueryClient } from "@tanstack/react-query";
+import { ProductVariantEditModal } from "./ProductVariantEditModal";
+import { RefreshCw } from "lucide-react";
+import { toast } from "sonner";
+import type { TProduct } from "@/types";
+
+interface ProductVariantModalProps {
+  open: boolean;
+  onClose: () => void;
+  editingVariant: TProduct | null;
+}
+
+export function ProductVariantModal({ open, onClose, editingVariant }: ProductVariantModalProps) {
+  const t = useTranslations("Admin.products");
+  const queryClient = useQueryClient();
+  const [isEditModalOpen, setIsEditModalOpen] = useState(false);
+  const [isRefreshing, setIsRefreshing] = useState(false);
+
+  const handleOpenEditModal = () => {
+    setIsEditModalOpen(true);
+  };
+
+  const handleCloseEditModal = () => {
+    setIsEditModalOpen(false);
+  };
+
+  const handleRefresh = async () => {
+    setIsRefreshing(true);
+    try {
+      await queryClient.invalidateQueries({ queryKey: ['products'] });
+      toast.success(t("refreshSuccess") || "Data refreshed successfully");
+    } catch (error) {
+      toast.error(t("refreshError") || "Failed to refresh data");
+    } finally {
+      setIsRefreshing(false);
+    }
+  };
+
+  return (
+    <>
+      <Modal 
+        open={open} 
+        onClose={onClose}
+        variant="centered"
+        size="md"
+        showOverlay={true}
+        closeOnClickOutside={true}
+        showCloseButton={true}
+      >
+        <div className="p-4 border-b">
+          <h2 className="text-lg font-semibold">
+            {t("productVariants") || "Product Variants"}
+          </h2>
+          <p className="text-sm text-gray-600 mt-1">
+            {t("manageProductVariants") || "Manage variants for this product"}
+          </p>
+        </div>
+
+        <ModalBody>
+          <div className="flex flex-col items-center justify-center py-8 space-y-4">
+            <p className="text-gray-600 text-center">
+              {t("productVariantInfo") || `Managing variants for: ${editingVariant?.name || editingVariant?.title || "Product"}`}
+            </p>
+
+            <div className="flex gap-3">
+              <Button
+                onClick={handleRefresh}
+                disabled={isRefreshing}
+                variant="outline"
+                className="px-6 py-2 border-gray-300 text-gray-700 hover:bg-gray-50"
+              >
+                <RefreshCw className={`h-4 w-4 mr-2 ${isRefreshing ? 'animate-spin' : ''}`} />
+                {isRefreshing ? (t("refreshing") || "Refreshing...") : (t("refresh") || "Refresh")}
+              </Button>
+
+              <Button
+                onClick={handleOpenEditModal}
+                className="px-6 py-2 bg-black hover:bg-gray-900 text-white"
+              >
+                {t("addVariant") || "Add Variant"}
+              </Button>
+            </div>
+          </div>
+        </ModalBody>
+      </Modal>
+
+      <ProductVariantEditModal
+        open={isEditModalOpen}
+        onClose={handleCloseEditModal}
+        variant={null}
+        productName={editingVariant?.name || editingVariant?.title}
+        productId={editingVariant?.id}
+      />
+    </>
+  );
+}

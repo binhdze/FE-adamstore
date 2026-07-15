@@ -1,0 +1,1364 @@
+{
+  "dateRangePicker": {
+    "presets": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "last7Days": "Last 7 days",
+      "last14Days": "Last 14 days",
+      "last30Days": "Last 30 days",
+      "thisWeek": "This week",
+      "lastWeek": "Last week",
+      "thisMonth": "This month",
+      "lastMonth": "Last month"
+    },
+    "compare": {
+      "label": "Compare",
+      "vs": "vs"
+    },
+    "actions": {
+      "cancel": "Cancel",
+      "update": "Update"
+    },
+    "selectPlaceholder": "Select..."
+  },
+  "Locale": {
+    "key": "en",
+    "name": "English",
+    "siteLanguage": "Site language"
+  },
+  "chatwithus": "Chat with us",
+  "Login": {
+    "title": "Log In",
+    "sub_title": "Log in with the account you have registered with us",
+    "email": {
+      "label": "Email",
+      "placeholder": "Email Address",
+      "validation": {
+        "invalid": "Invalid email",
+        "required": "Email is required"
+      }
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Password",
+      "validation": {
+        "required": "Password is required"
+      }
+    },
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "register": "Create an account now",
+    "login": "Log In",
+    "invalidCredentials": "Invalid login credentials",
+    "accountBlocked": "Your account has been blocked. Please contact support.",
+    "success": {
+      "title": "Login successful",
+      "message": "Welcome back! You have successfully logged in."
+    },
+    "failed": {
+      "title": "Login failed",
+      "message": "An error occurred during login. Please try again."
+    },
+    "action": {
+      "login": "Log In",
+      "loading": "Logging in..."
+    }
+  },
+  "Register": {
+    "title": "Register",
+    "sub_title": "Create a free account and enjoy it",
+    "name": {
+      "label": "Name",
+      "placeholder": "Account Name",
+      "validation": {
+        "required": "Name is required"
+      }
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "Email Address",
+      "validation": {
+        "invalid": "Invalid email",
+        "required": "Email is required"
+      }
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Password",
+      "validation": {
+        "minLength": "Password must be at least {length} characters long",
+        "required": "Password is required"
+      }
+    },
+    "confirmPassword": {
+      "label": "Confirm Password",
+      "placeholder": "Re-enter Password",
+      "validation": {
+        "mismatch": "Passwords do not match",
+        "required": "Please confirm your password"
+      }
+    },
+    "haveAccount": "Already have an account?",
+    "login": "Log In",
+    "register": "Create Account",
+    "emailExists": "Email already in use. Please log in or use another email.",
+    "success": {
+      "title": "Registration successful",
+      "message": "Welcome to Adam Store! Your account has been created successfully."
+    },
+    "failed": {
+      "title": "Registration failed",
+      "message": "An error occurred during registration. Please try again."
+    },
+    "action": {
+      "register": "Register",
+      "loading": "Registering..."
+    },
+    "verify": {
+      "title": "Verify Email",
+      "sub_title": "We've sent a verification email to {email}. Please check your inbox.",
+      "resend": "Resend verification email",
+      "haveAccount": "Already have an account?",
+      "login": "Log In",
+      "placeholder": "Enter verification code",
+      "backToLogin": "Back to login",
+      "validation": {
+        "required": "Verification code is required"
+      },
+      "no_email": {
+        "title": "No verification info found or session has expired.",
+        "message": "Go back to the registration page"
+      },
+      "success": {
+        "title": "Verification email sent",
+        "message": "We have resent the verification email to {email}. Please check your inbox."
+      },
+      "failed": {
+        "title": "Resending verification email failed",
+        "message": "An error occurred while resending the verification email. Please try again."
+      },
+      "action": {
+        "resend": "Resend",
+        "loading": "Sending..."
+      }
+    }
+  },
+  "Forgot_password": {
+    "title": "Forgot Password",
+    "sub_title": "Reset your password",
+    "email": {
+      "label": "Email",
+      "placeholder": "Email Address",
+      "validation": {
+        "invalid": "Invalid email",
+        "required": "Email is required"
+      }
+    },
+    "code": {
+      "label": "Verification Code",
+      "placeholder": "Enter verification code",
+      "validation": {
+        "required": "Verification code is required"
+      }
+    },
+    "new_password": {
+      "label": "New Password",
+      "placeholder": "New Password",
+      "validation": {
+        "minLength": "Password must be at least {length} characters long",
+        "required": "New password is required"
+      }
+    },
+    "confirm_new_password": {
+      "label": "Confirm New Password",
+      "placeholder": "Re-enter new password",
+      "validation": {
+        "mismatch": "Passwords do not match",
+        "required": "Please confirm your new password"
+      }
+    },
+    "backToLogin": "Back to login",
+    "emailNotFound": "Email not found. Please check and try again.",
+    "action": {
+      "code": {
+        "loading": "Verifying...",
+        "send": "Verify"
+      },
+      "email": {
+        "loading": "Sending code...",
+        "send": "Send code"
+      },
+      "reset": {
+        "loading": "Confirming...",
+        "reset": "Confirm"
+      }
+    }
+  },
+  "Auth": {
+    "unauthenticated": {
+      "title": "You haven't logged in yet",
+      "message": "Please log in to continue.",
+      "login": "Login"
+    }
+  },
+  "Sidebar": {
+    "title": "Dashboard",
+    "categories": "Categories",
+    "best_seller": "Best Seller",
+    "new_product": "New Products",
+    "about_us": "About Us",
+    "store_location": "Store Locations"
+  },
+  "Marketing": {
+    "categories": {
+      "noCategories": "No categories available."
+    },
+    "bestSellers": {
+      "title": "Best Sellers",
+      "badgeText": "Best Seller",
+      "noProducts": "No best-selling products available."
+    },
+    "newestProducts": {
+      "title": "Newest Products",
+      "badgeText": "Latest",
+      "noProducts": "No newest products available."
+    },
+    "heroBanner": {
+      "title": "New Products",
+      "description": "Discover our latest collection with unique designs and high quality that bring modern fashion style. Learn about the latest trends from Adam Store to update your fashion style.",
+      "buyNow": "Buy Now"
+    },
+    "sectionHeader": {
+      "allProducts": "All Products"
+    },
+    "product_details": {
+      "product_infor": {
+        "solded": "Solded",
+        "colors": "Colors",
+        "sizes": "Sizes",
+        "quantity": "Quantity",
+        "desc": "Product Description",
+        "product_actions": {
+          "add_to_cart": "Add Into Cart",
+          "buy_now": "Buy Now"
+        }
+      },
+      "reviews": {
+        "title": "Reviews",
+        "no_reviews": "No reviews available for this product.",
+        "write_review": "Write review",
+        "images_preview": {
+          "title": "Review Images Preview",
+          "review_date": "Review Date",
+          "images_in_this_review": "Images in this review"
+        }
+      },
+      "recommendations": {
+        "title": "You might also like",
+        "no_recommendations": "No products recommended."
+      },
+      "product_not_found": "The product you are looking for does not exist."
+    },
+    "noProductsFound": "No products found."
+  },
+  "Order": {
+    "title": "Order Confirmation",
+    "action": "Place Order",
+    "order_annouce": {
+      "order_code": "Order Code",
+      "success": {
+        "title": "Payment Successful",
+        "message": "You have successfully paid with VN pay. Please check your order in the 'My Orders' section."
+      },
+      "failure": {
+        "title": "Payment Failed",
+        "message": "Payment failed. Please check your order in the 'My Orders' section to try again."
+      },
+      "action": {
+        "close": "Close",
+        "go_to_orders": "Go to My Orders"
+      }
+    },
+    "delivery_info": {
+      "title": "Delivery Information",
+      "info_receiver": {
+        "name": "Full Name",
+        "address": "Shipping Address",
+        "phone": "Phone Number"
+      },
+      "no_address": "You don't have any saved addresses. Please add a new one.",
+      "action": {
+        "add_address": "Add Address",
+        "edit_address": "Edit"
+      }
+    },
+    "payment_display": {
+      "selected_discount": "Select a discount code",
+      "calcultating": "Calculating..."
+    },
+    "promotion": {
+      "title": "Promotion Code",
+      "placeholder": "Select a promotion code",
+      "no_promotion": "No promotion codes available"
+    },
+    "payment_methods": {
+      "header": "Pay",
+      "title": "Payment Method",
+      "cash": "Cash on Delivery",
+      "vnpay": "Payment via VNPAY"
+    },
+    "payment_summary": {
+      "title": "Payment Details",
+      "sub_total": "Subtotal",
+      "shipping_fee": "Shipping Fee",
+      "promotion": "Promotion Code",
+      "total": "Total",
+      "calcultating": "Calculating..."
+    },
+    "product_list": {
+      "title": "Products",
+      "color": "Color",
+      "size": "Size",
+      "quanity": "Quantity"
+    }
+  },
+  "Header": {
+    "search": {
+      "placeholder": "Search products...",
+      "noResults": "No products found"
+    },
+    "cart": {
+      "title": "Your Shopping Cart",
+      "allProducts": "All Products",
+      "empty": {
+        "title": "Your cart is empty",
+        "desc": "Looks like you haven&apos;t added anything to your cart yet. Start shopping and fill it up with your favorite items!",
+        "action": "Continue Shopping"
+      },
+      "viewCart": "Your Cart",
+      "buyNow": "Buy Now",
+      "subtotal": "Subtotal",
+      "products": "products",
+      "selected": "Selected",
+      "checkOut": {
+        "title": "Total orders ({count} products)",
+        "productFeeTotal": "Total cost of goods",
+        "shippingFee": "Shipping fee",
+        "total": "Total",
+        "action": {
+          "order": "Order",
+          "continue_to_buy": "Continue Shopping"
+        }
+      },
+      "color": "Color",
+      "size": "Size",
+      "remove": "Remove",
+      "deleteAll": "Delete All",
+      "confirm_to_delete": "Are you sure you want to delete this item from your cart ?",
+      "action": {
+        "confirm": "Continue",
+        "cancel": "Cancel"
+      }
+    },
+    "user": {
+      "welcome": "Welcome",
+      "login": "Login",
+      "register": "Register",
+      "profile": "Profile",
+      "logout": "Logout",
+      "myorder": "My Orders",
+      "adminDashboard": "Admin Dashboard"
+    }
+  },
+  "Profile": {
+    "tabs": {
+      "info": "Profile",
+      "addresses": "Addresses",
+      "change_password": "Change Password"
+    },
+    "title": "Account Information",
+    "personal_info": {
+      "title": "Personal Information",
+      "description": "Update your personal details",
+      "edit_profile": "Edit Profile",
+      "change_password": "Change Password",
+      "manage_addresses": "Manage Addresses",
+      "name": {
+        "label": "Full Name",
+        "placeholder": "Enter your name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter your email"
+      },
+      "sex": {
+        "label": "Gender",
+        "placeholder": "Select gender",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Enter phone number"
+      },
+      "dob": {
+        "label": "Date of Birth",
+        "placeholder": "Select date of birth"
+      },
+      "action": {
+        "save": "Save Changes",
+        "cancel": "Cancel",
+        "edit": "Edit",
+        "change_avatar": "Change Avatar",
+        "uploading": "Uploading..."
+      }
+    },
+    "change_password": {
+      "title": "Change Password",
+      "description": "Keep your account secure by using a strong, unique password.",
+      "current_password": {
+        "label": "Current Password",
+        "placeholder": "Enter current password",
+        "validation": {
+          "required": "Current password is required"
+        }
+      },
+      "new_password": {
+        "label": "New Password",
+        "placeholder": "Enter new password",
+        "validation": {
+          "minLength": "Password must be at least {length} characters long",
+          "required": "New password is required"
+        }
+      },
+      "confirm_new_password": {
+        "label": "Confirm New Password",
+        "placeholder": "Re-enter new password",
+        "validation": {
+          "mismatch": "Confirm password does not match",
+          "required": "Please confirm your new password"
+        }
+      },
+      "action": {
+        "save": "Save Changes",
+        "cancel": "Cancel",
+        "updating": "Updating..."
+      },
+      "success": {
+        "title": "Password changed successfully",
+        "message": "Your password has been updated successfully."
+      },
+      "failed": {
+        "title": "Password change failed",
+        "message": "An error occurred while changing the password. Please try again."
+      },
+      "empty_field": {
+        "title": "Please fill in all passwords",
+        "message": "Please fill in both the old and new passwords."
+      },
+      "incorrect_current_password": {
+        "title": "Incorrect current password",
+        "message": "Please double-check your current password and try again."
+      },
+      "same_password": {
+        "title": "New password cannot be the same as current password",
+        "message": "Please choose a new password that is different from your current one."
+      },
+      "missmatch": {
+        "title": "New password and confirm password do not match",
+        "message": "Please ensure your new password and confirm password match."
+      }
+    },
+    "address": {
+      "title": "My Addresses",
+      "description": "Manage your delivery addresses",
+      "add_address": "Add New Address",
+      "edit_address": "Edit Address",
+      "no_address": "No addresses found.",
+      "address": "Address",
+      "full_name": {
+        "label": "Full Name",
+        "placeholder": "Enter full name",
+        "validation": {
+          "required": "Full name is required"
+        }
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Enter phone number",
+        "validation": {
+          "required": "Phone number is required",
+          "invalid": "Invalid phone number"
+        }
+      },
+      "address_line1": {
+        "label": "Address Line 1",
+        "placeholder": "Enter detailed address (house number, street name, ward/commune)",
+        "validation": {
+          "required": "Address Line 1 is required"
+        }
+      },
+      "address_line2": {
+        "label": "Address Line 2",
+        "placeholder": "Enter Address Line 2 (optional)"
+      },
+      "city": {
+        "label": "City",
+        "placeholder": "Select city",
+        "validation": {
+          "required": "City is required"
+        }
+      },
+      "district": {
+        "label": "District",
+        "placeholder": "Select district",
+        "validation": {
+          "required": "District is required"
+        }
+      },
+      "ward": {
+        "label": "Ward",
+        "placeholder": "Select ward",
+        "validation": {
+          "required": "Ward is required"
+        }
+      },
+      "set_default": {
+        "title": "Default",
+        "label": "Set as default address"
+      },
+      "validation": {
+        "required_fields": "Please enter all required information"
+      },
+      "choose": {
+        "title": "Choose Address",
+        "décription": "Select one of your saved addresses"
+      },
+      "success": {
+        "title_add": "Address added successfully",
+        "message_add": "Your address has been added successfully.",
+        "title_update": "Address updated successfully",
+        "message_update": "Your address has been updated successfully.",
+        "title_delete": "Address deleted successfully",
+        "message_delete": "Your address has been deleted successfully.",
+        "message_update_order": "Address updated successfully"
+      },
+      "failed": {
+        "title": "Operation failed",
+        "message": "An error occurred during the operation. Please try again."
+      },
+      "action": {
+        "add": "Add Address",
+        "save": "Save Address",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "confirm_delete": "Are you sure you want to delete this address?",
+        "confirm_change": "Are you sure you want to change to this address?"
+      }
+    },
+    "my_orders": {
+      "tabs": {
+        "all": "All",
+        "pending": "Orders Pending Confirmation",
+        "processing": "Orders Processing",
+        "shipped": "Orders Shipped",
+        "delivered": "Orders Delivered",
+        "canceled": "Orders Cancelled"
+      },
+      "title": "My Orders",
+      "no_orders": "You don't have any orders.",
+      "order_id": "Order ID",
+      "date": "Date",
+      "status": "Status",
+      "total": "Total",
+      "items": "items",
+      "view_details": "View details",
+      "actions": {
+        "view_more": "View more",
+        "retry_payment": "Retry payment",
+        "change_address": "Change shipping address",
+        "cancel_order": "Cancel order",
+        "wait": "Wait",
+        "confirm_received": "Confirm receipt",
+        "contact_us": "Contact us",
+        "buy_again": "Buy again"
+      },
+      "summary": {
+        "total_amount": "Total amount ({count} items)"
+      },
+      "confirm": {
+        "cancel_order": "Are you sure you want to cancel this order?"
+      },
+      "messages": {
+        "cancel_success": "Order canceled successfully"
+      },
+      "review": {
+        "title": "Product Review",
+        "view_review": "View review",
+        "write_review": "Write a review",
+        "loading": "Loading . . .",
+        "product": {
+          "color": "Color",
+          "size": "Size",
+          "quantity": "Quantity"
+        },
+        "rating": {
+          "quality_label": "Product quality"
+        },
+        "content": {
+          "label": "Review content",
+          "placeholder": "Share your experience with other buyers."
+        },
+        "images": {
+          "add_button": "Add images"
+        },
+        "actions": {
+          "cancel": "Cancel",
+          "complete": "Complete",
+          "update": "Update"
+        },
+        "messages": {
+          "upload_success": "Image uploaded successfully",
+          "upload_error": "An error occurred while uploading the image",
+          "create_success": "Product review created successfully",
+          "update_success": "Product review updated successfully"
+        }
+      },
+      "order_details": {
+        "title": "Order Details",
+        "product_list": {
+          "title": "Products",
+          "color": "Color",
+          "size": "Size",
+          "quantity": "Quantity",
+          "price": "Price"
+        },
+        "shipping_info": {
+          "title": "Shipping Information",
+          "name": "Full name",
+          "address": "Address",
+          "phone": "Phone number"
+        },
+        "payment_info": {
+          "title": "Payment Information",
+          "method": "Payment method",
+          "status": "Payment status"
+        },
+        "summary": {
+          "title": "Order Summary",
+          "sub_total": "Subtotal",
+          "shipping_fee": "Shipping fee",
+          "promotion": "Promotion code",
+          "total": "Total"
+        },
+        "back_to_orders": "Back to my orders",
+        "retry_payment": {
+          "title": "Retry payment",
+          "failed": "Could not create payment link. Please try again.",
+          "error": "An error occurred while creating the payment link."
+        }
+      }
+    }
+  },
+  "Footer": {
+    "brand": {
+      "title": "Adam Store listens to you!",
+      "description": "We always appreciate and look forward to receiving all feedback from customers to be able to upgrade service experience and better products.",
+      "feedbackButton": "Give Feedback"
+    },
+    "contact": {
+      "hotline": "Hotline: 19001004 446",
+      "hours": {
+        "weekdays": "Mon - Fri: 8am - 8pm",
+        "weekends": "Sat - Sun: 8am - 1pm"
+      }
+    },
+    "social": {
+      "title": "FOLLOW US",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "community": "Community"
+    },
+    "policies": {
+      "title": "POLICIES",
+      "return": "Return Policy",
+      "shipping": "Shipping Policy",
+      "privacy": "Privacy Policy",
+      "delivery": "Delivery Policy"
+    },
+    "customerCare": {
+      "title": "CUSTOMER CARE",
+      "sizeGuide": "Size Guide",
+      "careInstructions": "Care Instructions",
+      "faq": "FAQ",
+      "contact": "Contact Us"
+    },
+    "about": {
+      "title": "ABOUT ADAM STORE",
+      "story": "Our Story",
+      "careers": "Careers",
+      "news": "News",
+      "sustainability": "Sustainability"
+    },
+    "branches": {
+      "title": "BRANCH ADDRESSES",
+      "phone": "Tel"
+    }
+  },
+  "Admin": {
+    "status": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "SUSPENDED": "Suspended"
+    },
+    "topsell": {
+      "title": "Top Selling Products",
+      "retry": "Retry",
+      "cannotLoad": "Unable to load data",
+      "cannotLoadDetail": "An error occurred while loading the top-selling products",
+      "noData": "No top-selling product data available",
+      "tryChangeRange": "Try changing the date range to view data",
+      "name": "Product Name",
+      "sold": "Sold",
+      "revenue": "Revenue",
+      "viewAll": "View all products"
+    },
+    "ACTIVE": "Active",
+    "INACTIVE": "Inactive",
+    "dashboard": {
+      "noRevenueData": "No revenue data available",
+      "title": "Dashboard",
+      "welcome": "Welcome to your admin dashboard. Here's what's happening with your store today.",
+      "overview": {
+        "title": "Overview",
+        "description": "Monthly revenue for the current year",
+        "button": "Export revenue",
+        "loading": "Exporting..."
+      },
+      "recentOrders": {
+        "title": "Recent Orders",
+        "description": "Latest orders from your customers"
+      },
+      "topProducts": {
+        "title": "Top Selling Products",
+        "description": "Your best performing products this month"
+      }
+    },
+    "navigation": {
+      "dashboard": "Dashboard",
+      "products": "Products",
+      "orders": "Orders",
+      "users": "Users",
+      "branches": "Branches",
+      "colors": "Colors",
+      "sizes": "Sizes",
+      "promotions": "Promotions",
+      "files": "Files",
+      "chat": "Chat",
+      "categories": "Categories",
+      "paymentHistory": "Payment History"
+    },
+    "products": {
+      "productUpdated": "Product updated successfully",
+      "restorePayment": "Restore",
+      "updateProductTitle": "Update Product",
+      "updateProduct": "Update Product",
+      "title": "Products Management",
+      "variantsDescription": "Manage products including variants, colors, sizes, prices, and inventory",
+      "name": "Product Name",
+      "price": "Price",
+      "stock": "Stock",
+      "images": "Images",
+      "sizes": "Sizes",
+      "soldQuantity": "Sold Quantity",
+      "variantCount": "Variants",
+      "status": "Status",
+      "selectProduct": "Select a product",
+      "selectColor": "Select color",
+      "selectSize": "Select size",
+      "sku": "SKU",
+      "weight": "Weight",
+      "dimensions": "Dimensions",
+      "tags": "Tags",
+      "featured": "Featured",
+      "published": "Published",
+      "draft": "Draft",
+      "outOfStock": "Out of Stock",
+      "inStock": "In Stock",
+      "lowStock": "Low Stock",
+      "totalProducts": "Total Products",
+      "totalVariants": "Total Variants",
+      "averagePrice": "Average Price",
+      "totalStock": "Total Stock",
+      "activeProducts": "active",
+      "inactiveProducts": "inactive",
+      "availableProducts": "available products",
+      "allColorsSizes": "All colors and sizes",
+      "acrossAllVariants": "Across all variants",
+      "cancel": "Cancel",
+      "save": "Save",
+      "add": "Add",
+      "saving": "Saving...",
+      "createVariant": "Create Variant",
+      "updateVariant": "Update Variant",
+      "deleteVariant": "Delete Variant",
+      "restoreVariant": "Restore Variant",
+      "deleteVariantConfirm": "Are you sure you want to delete this product variant?",
+      "restoreVariantConfirm": "Are you sure you want to restore this product variant?",
+      "deleteProductConfirm": "Are you sure you want to delete this product?",
+      "restoreProductConfirm": "Are you sure you want to restore this product?",
+      "addVariantDescription": "Create a new product variant with specific color, size, price, and quantity",
+      "editVariantDescription": "Update the product variant information",
+      "viewDetails": "Details",
+      "productVariants": "Product Variants",
+      "noVariants": "No variants available",
+      "noProductsFound": "No products found",
+      "noProductsDescription": "Create your first product to get started",
+      "productName": "Product Name",
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "addVariantTitle": "Add Product Variant",
+      "editVariantTitle": "Edit Product Variant",
+      "confirm": "Confirm",
+      "manageProductVariants": "Manage variants for this product",
+      "productVariantInfo": "Managing variants for product",
+      "refreshing": "Refreshing...",
+      "productsTitle": "Product Management",
+      "productsDescription": "Manage products including variants, colors, sizes, prices and inventory",
+      "searchProducts": "Search products...",
+      "addProduct": "Add Product",
+      "productNotFound": "Product not found",
+      "back": "Back",
+      "category": "Category",
+      "categoryShirt": "Shirt",
+      "reviews": "Reviews",
+      "noVariantsFound": "No variants found",
+      "itemsPerPage": "Items per page",
+      "showingResults": "Showing",
+      "of": "of",
+      "variants": "variants",
+      "noImagesAvailable": "No images available",
+      "refreshSuccess": "Data refreshed successfully",
+      "refreshError": "Failed to refresh data",
+      "variantsTitle": "Product Variants",
+      "refresh": "Refresh",
+      "addVariant": "Add Variant",
+      "productDetails": "Product Details",
+      "editProduct": "Edit Product",
+      "rating": "Rating",
+      "colors": "Colors",
+      "description": "Product Description",
+      "id": "ID",
+      "product": "Product",
+      "quantity": "Quantity",
+      "size": "Size",
+      "color": "Color",
+      "actions": "Actions",
+      "editVariant": "Edit Variant",
+      "addProductTitle": "Add Product",
+      "enterProductName": "Enter product name",
+      "enterDescription": "Enter product description",
+      "image": "Image",
+      "uploadImage": "Upload image",
+      "productCreated": "Product created successfully",
+      "selectCategory": "Select category",
+      "deleteProduct": "Delete Product"
+    },
+    "categories": {
+      "deletePayment": "Delete",
+      "categoriesTitle": "Category Management",
+      "categoriesDescription": "Manage product categories and classifications",
+      "addCategory": "Add Category",
+      "editCategory": "Edit Category",
+      "categoryName": "Category Name",
+      "enterCategoryName": "Enter category name",
+      "enterDescription": "Enter category description",
+      "changeImage": "Change image",
+      "uploadImage": "Upload image",
+      "totalCategories": "Total Categories",
+      "activeCategories": "Active Categories",
+      "inactiveCategories": "Inactive Categories",
+      "currentPage": "Current Page",
+      "noCategoriesFound": "No categories found",
+      "noCategoriesDescription": "Create your first category to get started",
+      "categoryCreated": "Category created successfully",
+      "categoryUpdated": "Category updated successfully",
+      "categoryDeleted": "Category deleted successfully",
+      "categoryRestored": "Category restored successfully",
+      "deleteCategory": "Delete Category",
+      "id": "ID",
+      "description": "Description",
+      "image": "Image",
+      "status": "Status",
+      "createdAt": "Created At",
+      "actions": "Actions",
+      "refresh": "Refresh",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update",
+      "saving": "Saving...",
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive"
+    },
+    "users": {
+      "headers": {
+        "id": "ID",
+        "avatar": "Avatar",
+        "name": "Name",
+        "email": "Email",
+        "gender": "Gender",
+        "dob": "Birthday",
+        "roles": "Roles",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "title": "Users Management",
+      "description": "Manage system users",
+      "addUser": "Add User",
+      "editUser": "Edit User",
+      "userDetails": "User Details",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "role": "Role",
+      "avatar": "Avatar",
+      "joinDate": "Join Date",
+      "lastLogin": "Last Login",
+      "verified": "Verified",
+      "blocked": "Blocked",
+      "admin": "Admin",
+      "customer": "Customer",
+      "moderator": "Moderator",
+      "searchPlaceholder": "Search by name or email...",
+      "noUsersFound": "No users found",
+      "noRoles": "No roles",
+      "openMenu": "Open menu",
+      "ACTIVE": "Active",
+      "gender": {
+        "title": "Gender",
+        "placeholder": "Select gender",
+        "MALE": "Male",
+        "FEMALE": "Female",
+        "Other": "Other"
+      }
+    },
+    "branches": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "title": "Branch Management",
+      "description": "Manage store branches and locations",
+      "addBranch": "Add Branch",
+      "editBranch": "Edit Branch",
+      "branchName": "Branch Name",
+      "address": "Address",
+      "phone": "Phone",
+      "manager": "Manager",
+      "openingHours": "Opening Hours",
+      "coordinates": "Coordinates",
+      "totalBranches": "Total Branches",
+      "activeBranches": "Active Branches",
+      "inactiveBranches": "Inactive Branches",
+      "activeStoreLocations": "Active store locations",
+      "currentlyOperational": "Currently operational",
+      "temporarilyClosed": "Temporarily closed",
+      "storeBranches": "Store Branches",
+      "listOfAllBranches": "List of all store branches and their information",
+      "noBranchesFound": "No branches found",
+      "id": "ID",
+      "name": "Name",
+      "location": "Location",
+      "phoneNumber": "Phone Number",
+      "status": "Status",
+      "creator": "Creator",
+      "actions": "Actions",
+      "refresh": "Refresh",
+      "createNewBranch": "Create New Branch",
+      "updateBranchInfo": "Update the branch information below.",
+      "addNewBranch": "Add a new branch to the system.",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update",
+      "deleteBranch": "Delete",
+      "restoreBranch": "Restore",
+      "deleteBranchConfirm": "Are you sure you want to delete this branch?"
+    },
+    "sizes": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "title": "Size Management",
+      "description": "Manage product sizes",
+      "addSize": "Add Size",
+      "editSize": "Edit Size",
+      "sizeName": "Size Name",
+      "sizeCode": "Size Code",
+      "measurements": "Measurements",
+      "totalSizes": "Total Sizes",
+      "availableProductSizes": "Available product sizes",
+      "currentPage": "Current Page",
+      "ofPages": "of {totalPages} pages",
+      "itemsPerPage": "Items per Page",
+      "showingOnCurrentPage": "showing on current page",
+      "productSizes": "Product Sizes",
+      "listOfAllAvailableSizes": "List of all available product sizes",
+      "noSizesFound": "No sizes found",
+      "id": "ID",
+      "name": "Name",
+      "refresh": "Refresh"
+    },
+    "colors": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "title": "Color Management",
+      "description": "Manage product colors and variations",
+      "addColor": "Add Color",
+      "editColor": "Edit Color",
+      "deleteColor": "Delete",
+      "restoreColor": "Restore",
+      "colorName": "Color Name",
+      "totalColors": "Total Colors",
+      "activeColors": "Active Colors",
+      "inactiveColors": "Inactive Colors",
+      "availableProductColors": "Available product colors",
+      "currentlyActive": "Currently active",
+      "temporarilyDisabled": "Temporarily disabled",
+      "productColors": "Product Colors",
+      "listOfAllColors": "List of all available product colors",
+      "noColorsFound": "No colors found",
+      "id": "ID",
+      "name": "Name",
+      "color": "Color",
+      "colorValue": "Color Value",
+      "status": "Status",
+      "creator": "Creator",
+      "actions": "Actions",
+      "refresh": "Refresh",
+      "createNewColor": "Create New Color",
+      "updateColorInfo": "Update the color information below.",
+      "addNewColor": "Add a new color to the system.",
+      "cancel": "Cancel",
+      "create": "Create",
+      "update": "Update",
+      "deleteColorConfirm": "Are you sure you want to delete this color?",
+      "colorPreviewNote": "Color preview is generated based on the name. Common color names like 'red', 'blue', 'green' will show their standard colors."
+    },
+    "orders": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "noRecentOrders": "No recent orders",
+      "title": "Order Management",
+      "description": "Manage customer orders and order status",
+      "totalOrders": "Total Orders",
+      "pendingOrders": "Pending Orders",
+      "completedOrders": "Completed Orders",
+      "cancelledOrders": "Cancelled Orders",
+      "processingOrders": "Processing Orders",
+      "shippedOrders": "Shipped Orders",
+      "deliveredOrders": "Delivered Orders",
+      "recentOrders": "Recent Orders",
+      "orderHistory": "Order History",
+      "noOrdersFound": "No orders found",
+      "orderId": "Order ID",
+      "customer": "Customer",
+      "customerName": "Customer Name",
+      "total": "Total",
+      "status": "Status",
+      "items": "Items",
+      "date": "Date",
+      "orderDate": "Order Date",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "editOrder": "Edit Order",
+      "cancelOrder": "Cancel Order",
+      "deleteOrder": "Delete",
+      "restoreOrder": "Restore",
+      "pending": "Pending",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled",
+      "allStatus": "All Status",
+      "filterByStatus": "Filter by status",
+      "searchOrders": "Search orders...",
+      "refresh": "Refresh",
+      "deleteOrderConfirm": "Are you sure you want to delete this order?",
+      "cancelOrderConfirm": "Are you sure you want to cancel this order?",
+      "orderDeletedSuccess": "Order deleted successfully",
+      "orderCancelledSuccess": "Order cancelled successfully",
+      "failedToDeleteOrder": "Failed to delete order",
+      "failedToCancelOrder": "Failed to cancel order",
+      "showingResults": "Showing {start} to {end} of {total} orders",
+      "itemsCount": "{count} items",
+      "address": "Address",
+      "shippingAddress": "Shipping Address",
+      "customerInfo": "Customer Information",
+      "deliveryAddress": "Delivery Address",
+      "orderItems": "Order Items",
+      "color": "Color",
+      "size": "Size",
+      "quantity": "Quantity"
+    },
+    "paymentHistory": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "title": "Payment History",
+      "description": "Manage payment transactions and history",
+      "totalPayments": "Total Payments",
+      "paidPayments": "Paid Payments",
+      "pendingPayments": "Pending Payments",
+      "refundedPayments": "Refunded Payments",
+      "canceledPayments": "Canceled Payments",
+      "failedPayments": "Failed Payments",
+      "recentPayments": "Recent Payments",
+      "paymentTransactions": "Payment Transactions",
+      "noPaymentsFound": "No payments found",
+      "paymentId": "Payment ID",
+      "paymentMethod": "Payment Method",
+      "amount": "Amount",
+      "totalAmount": "Total Amount",
+      "status": "Status",
+      "paymentTime": "Payment Time",
+      "isPrimary": "Primary",
+      "actions": "Actions",
+      "viewDetails": "View Details",
+      "deletePayment": "Delete",
+      "restorePayment": "Restore",
+      "paid": "Paid",
+      "pending": "Pending",
+      "refunded": "Refunded",
+      "canceled": "Canceled",
+      "failed": "Failed",
+      "allStatus": "All Status",
+      "filterByStatus": "Filter by status",
+      "searchPayments": "Search payments...",
+      "refresh": "Refresh",
+      "deletePaymentConfirm": "Are you sure you want to delete this payment?",
+      "paymentDeletedSuccess": "Payment deleted successfully",
+      "failedToDeletePayment": "Failed to delete payment",
+      "showingResults": "Showing {start} to {end} of {total} payments",
+      "yes": "Yes",
+      "no": "No"
+    },
+    "promotions": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "title": "Promotions",
+      "description": "Manage promotional offers and discounts",
+      "totalPromotions": "Total Promotions",
+      "activePromotions": "Active Promotions",
+      "inactivePromotions": "Inactive Promotions",
+      "averageDiscount": "Average Discount",
+      "thisMonthPromotions": "This Month",
+      "promotionTrend": "Trend",
+      "allPromotions": "All promotional offers",
+      "active": "Active",
+      "inactive": "Inactive",
+      "avgDiscountValue": "Average discount value",
+      "createdThisMonth": "Created this month",
+      "increasing": "Increasing",
+      "stable": "Stable",
+      "promotionList": "Promotion List",
+      "noPromotionsFound": "No promotions found",
+      "id": "ID",
+      "name": "Name",
+      "discount": "Discount",
+      "period": "Period",
+      "status": "Status",
+      "createdDate": "Created Date",
+      "actions": "Actions",
+      "addPromotion": "Add Promotion",
+      "editPromotion": "Edit Promotion",
+      "deletePromotion": "Delete",
+      "restorePromotion": "Restore",
+      "refresh": "Refresh",
+      "searchPromotions": "Search promotions...",
+      "filterByStatus": "Filter by status",
+      "allStatus": "All Status",
+      "code": "Code",
+      "discountPercent": "Discount (%)",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "activeStatus": "Active",
+      "addPromotionDescription": "Create a new promotional offer",
+      "editPromotionDescription": "Update promotional offer details",
+      "codePlaceholder": "Enter promotion code",
+      "descriptionPlaceholder": "Enter promotion description",
+      "codeRequired": "Promotion code is required",
+      "invalidDiscountPercent": "Discount must be between 0 and 100",
+      "invalidDateRange": "End date must be after start date",
+      "cancel": "Cancel",
+      "saving": "Saving...",
+      "createPromotion": "Create Promotion",
+      "updatePromotion": "Update Promotion",
+      "promotionCreatedSuccess": "Promotion created successfully",
+      "promotionUpdatedSuccess": "Promotion updated successfully",
+      "promotionDeletedSuccess": "Promotion deleted successfully",
+      "promotionRestoredSuccess": "Promotion restored successfully",
+      "deletePromotionConfirm": "Are you sure you want to delete this promotion?",
+      "restorePromotionConfirm": "Are you sure you want to restore this promotion?"
+    },
+    "files": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive",
+      "title": "Files Management",
+      "description": "Manage uploaded files",
+      "uploadFile": "Upload File",
+      "fileName": "File Name",
+      "fileSize": "File Size",
+      "fileType": "File Type",
+      "uploadDate": "Upload Date",
+      "downloadFile": "Download File"
+    },
+    "chat": {
+      "title": "Chat Management",
+      "description": "Manage conversations and messages with customers",
+      "refresh": "Refresh",
+      "realTime": "Real-time",
+      "offline": "Offline",
+      "searchPlaceholder": "Search conversations...",
+      "connected": "Connected",
+      "disconnected": "Disconnected",
+      "conversations": "conversations",
+      "noConversations": "No conversations yet",
+      "noConversationsDescription": "Conversations will appear when customers send messages",
+      "selectConversation": "Select a conversation",
+      "selectConversationDescription": "Choose a conversation from the left list to start",
+      "noMessages": "No messages yet",
+      "noMessagesDescription": "Start the conversation by sending the first message",
+      "messagePlaceholder": "Type a message...",
+      "groupChat": "Group chat",
+      "directMessage": "Direct message",
+      "members": "members",
+      "unknownCustomer": "Unknown customer",
+      "unknown": "Unknown",
+      "admin": "Admin",
+      "customer": "Customer",
+      "websocketConnected": "Real-time connection successful!",
+      "websocketDisconnected": "Real-time connection lost",
+      "websocketNotConnected": "WebSocket not connected",
+      "websocketError": "Real-time connection error",
+      "httpFallbackNotImplemented": "HTTP API not yet implemented",
+      "sendMessageError": "Error sending message",
+      "messageDeleted": "Message deleted!",
+      "deleteMessageError": "Error deleting message",
+      "switchedToWebSocket": "Switched to WebSocket mode",
+      "switchedToHttp": "Switched to HTTP mode",
+      "loadingConversations": "Loading conversations...",
+      "loadingMessages": "Loading messages...",
+      "conversationLoadError": "Error loading conversations",
+      "messagesLoadError": "Error loading messages",
+      "searchError": "Error searching",
+      "connectionStatus": "Connection Status",
+      "online": "Online",
+      "typing": "Typing...",
+      "lastSeen": "Last seen",
+      "messageStatus": {
+        "sending": "Sending",
+        "sent": "Sent",
+        "delivered": "Delivered",
+        "read": "Read",
+        "failed": "Failed to send"
+      },
+      "actions": {
+        "reply": "Reply",
+        "forward": "Forward",
+        "delete": "Delete",
+        "edit": "Edit",
+        "copy": "Copy",
+        "quote": "Quote"
+      },
+      "notifications": {
+        "newMessage": "New message from {name}",
+        "messageDeleted": "Message has been deleted",
+        "conversationCreated": "New conversation created",
+        "userJoined": "{name} joined the conversation",
+        "userLeft": "{name} left the conversation"
+      },
+      "createConversation": "Create Conversation",
+      "selectConversationFirst": "Select a conversation to start...",
+      "selectConversationToStart": "Select a conversation to start messaging",
+      "chatWith": "Chatting with",
+      "messageSentWebSocket": "Message sent via WebSocket!",
+      "messageDeletedWebSocket": "Message deleted via WebSocket!",
+      "confirmDeleteMessage": "Are you sure you want to delete this message?",
+      "creatingConversation": "Creating conversation...",
+      "newConversation": "New conversation from",
+      "messagesRefreshed": "Messages refreshed successfully",
+      "refreshMessagesError": "Error refreshing messages"
+    },
+    "common": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "na": "N/A",
+      "add": "Add",
+      "save": "Save",
+      "cancel": "Cancel",
+      "search": "Search",
+      "filter": "Filter",
+      "export": "Export",
+      "import": "Import",
+      "actions": "Actions",
+      "status": "Status",
+      "active": "Active",
+      "inactive": "Inactive",
+      "loading": "Loading...",
+      "noData": "No data available",
+      "confirm": "Confirm",
+      "close": "Close",
+      "view": "View",
+      "update": "Update",
+      "create": "Create",
+      "remove": "Remove",
+      "restore": "Restore",
+      "duplicate": "Duplicate",
+      "archive": "Archive",
+      "publish": "Publish",
+      "unpublish": "Unpublish",
+      "enable": "Enable",
+      "disable": "Disable",
+      "yes": "Yes",
+      "no": "No",
+      "success": "Success",
+      "error": "Error",
+      "warning": "Warning",
+      "info": "Info",
+      "required": "Required",
+      "optional": "Optional",
+      "selectAll": "Select All",
+      "deselectAll": "Deselect All",
+      "bulkActions": "Bulk Actions",
+      "itemsSelected": "items selected",
+      "page": "Page",
+      "of": "of",
+      "showing": "Showing",
+      "to": "to",
+      "entries": "entries",
+      "previous": "Previous",
+      "next": "Next",
+      "first": "First",
+      "last": "Last",
+      "refresh": "Refresh"
+    },
+    "messages": {
+      "deleteConfirm": "Are you sure you want to delete this item?",
+      "deleteSuccess": "Item deleted successfully",
+      "deleteError": "Failed to delete item",
+      "saveSuccess": "Item saved successfully",
+      "saveError": "Failed to save item",
+      "updateSuccess": "Item updated successfully",
+      "updateError": "Failed to update item",
+      "createSuccess": "Item created successfully",
+      "createError": "Failed to create item",
+      "restoreSuccess": "Item restored successfully",
+      "restoreError": "Failed to restore item",
+      "noItemsFound": "No items found",
+      "loadingData": "Loading data...",
+      "serverError": "Server error occurred",
+      "networkError": "Network error occurred",
+      "validationError": "Please check your input",
+      "permissionDenied": "Permission denied",
+      "sessionExpired": "Session expired, please login again"
+    }
+  }
+}

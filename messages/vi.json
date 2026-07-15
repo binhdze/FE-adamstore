@@ -1,0 +1,1389 @@
+{
+  "dateRangePicker": {
+    "presets": {
+      "today": "Hôm nay",
+      "yesterday": "Hôm qua",
+      "last7Days": "7 ngày qua",
+      "last14Days": "14 ngày qua",
+      "last30Days": "30 ngày qua",
+      "thisWeek": "Tuần này",
+      "lastWeek": "Tuần trước",
+      "thisMonth": "Tháng này",
+      "lastMonth": "Tháng trước"
+    },
+    "compare": {
+      "label": "So sánh",
+      "vs": "với"
+    },
+    "actions": {
+      "cancel": "Hủy",
+      "update": "Cập nhật"
+    },
+    "selectPlaceholder": "Chọn..."
+  },
+  "Locale": {
+    "key": "vi",
+    "name": "Tiếng Việt",
+    "siteLanguage": "Ngôn ngữ trang web"
+  },
+  "Languages": {
+    "chatwithus": "Chat với shop"
+  },
+  "chatwithus": "Chat với shop",
+  "Login": {
+    "title": "Đăng nhập",
+    "sub_title": "Đăng nhập tài khoản đã đăng ký với chúng tôi",
+    "email": {
+      "label": "Email",
+      "placeholder": "Địa chỉ Email",
+      "validation": {
+        "invalid": "Email không hợp lệ",
+        "required": "Email là bắt buộc"
+      }
+    },
+    "password": {
+      "label": "Mật khẩu",
+      "placeholder": "Mật khẩu",
+      "validation": {
+        "required": "Mật khẩu là bắt buộc"
+      }
+    },
+    "forgotPassword": "Quên mật khẩu ?",
+    "noAccount": "Bạn chưa có tài khoản ?",
+    "register": "Tạo tài khoản ngay",
+    "login": "Đăng nhập",
+    "invalidCredentials": "Thông tin đăng nhập không hợp lệ",
+    "accountBlocked": "Tài khoản của bạn đã bị khóa. Vui lòng liên hệ bộ phận hỗ trợ.",
+    "success": {
+      "title": "Đăng nhập thành công",
+      "message": "Chào mừng trở lại! Bạn đã đăng nhập thành công."
+    },
+    "failed": {
+      "title": "Đăng nhập thất bại",
+      "message": "Đã xảy ra lỗi trong quá trình đăng nhập. Vui lòng thử lại."
+    },
+    "action": {
+      "login": "Đăng nhập",
+      "loading": "Đang đăng nhập..."
+    }
+  },
+  "Register": {
+    "title": "Đăng ký",
+    "sub_title": "Tạo một tài khoản miễn phí và tận hưởng nó",
+    "name": {
+      "label": "Tên",
+      "placeholder": "Tên tài khoản",
+      "validation": {
+        "required": "Tên là bắt buộc"
+      }
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "Địa chỉ Email",
+      "validation": {
+        "invalid": "Email không hợp lệ",
+        "required": "Email là bắt buộc"
+      }
+    },
+    "password": {
+      "label": "Mật khẩu",
+      "placeholder": "Mật khẩu",
+      "validation": {
+        "minLength": "Mật khẩu phải có ít nhất {length} ký tự",
+        "required": "Mật khẩu là bắt buộc"
+      }
+    },
+    "confirmPassword": {
+      "label": "Xác nhận mật khẩu",
+      "placeholder": "Nhập lại mật khẩu",
+      "validation": {
+        "mismatch": "Mật khẩu xác nhận không khớp",
+        "required": "Vui lòng xác nhận mật khẩu"
+      }
+    },
+    "haveAccount": "Bạn đã có tài khoản ?",
+    "login": "Đăng nhập",
+    "register": "Tạo tài khoản",
+    "emailExists": "Email đã được sử dụng. Vui lòng đăng nhập hoặc sử dụng email khác.",
+    "success": {
+      "title": "Đăng ký thành công",
+      "message": "Chào mừng bạn đến với Adam Store! Tài khoản của bạn đã được tạo thành công."
+    },
+    "failed": {
+      "title": "Đăng ký thất bại",
+      "message": "Đã xảy ra lỗi trong quá trình đăng ký. Vui lòng thử lại."
+    },
+    "action": {
+      "register": "Đăng ký",
+      "loading": "Đang đăng ký..."
+    },
+    "verify": {
+      "title": "Xác minh email",
+      "sub_title": "Chúng tôi đã gửi một email xác minh đến {email}. Vui lòng kiểm tra hộp thư đến của bạn.",
+      "resend": "Gửi lại email xác minh",
+      "haveAccount": "Bạn đã có tài khoản ?",
+      "login": "Đăng nhập ",
+      "placeholder": "Nhập mã xác minh",
+      "backToLogin": "Quay lại đăng nhập",
+      "validation": {
+        "required": "Mã xác minh là bắt buộc"
+      },
+      "no_email": {
+        "title": "Không tìm thấy thông tin xác thực hoặc phiên làm việc đã hết hạn.",
+        "message": "Quay lại trang đăng ký"
+      },
+      "success": {
+        "title": "Email xác minh đã được gửi",
+        "message": "Chúng tôi đã gửi lại email xác minh đến {email}. Vui lòng kiểm tra hộp thư đến của bạn."
+      },
+      "failed": {
+        "title": "Gửi lại email xác minh thất bại",
+        "message": "Đã xảy ra lỗi trong quá trình gửi lại email xác minh. Vui lòng thử lại."
+      },
+      "action": {
+        "resend": "Gửi lại",
+        "loading": "Đang gửi..."
+      }
+    }
+  },
+  "Forgot_password": {
+    "title": "Quên mật khẩu",
+    "sub_title": "Khôi phục mật khẩu của bạn",
+    "email": {
+      "label": "Email",
+      "placeholder": "Địa chỉ Email",
+      "validation": {
+        "invalid": "Email không hợp lệ",
+        "required": "Email là bắt buộc"
+      }
+    },
+    "code": {
+      "label": "Mã xác minh",
+      "placeholder": "Nhập mã xác minh",
+      "validation": {
+        "required": "Mã xác minh là bắt buộc"
+      }
+    },
+    "new_password": {
+      "label": "Mật khẩu mới",
+      "placeholder": "Mật khẩu mới",
+      "validation": {
+        "minLength": "Mật khẩu phải có ít nhất {length} ký tự",
+        "required": "Mật khẩu mới là bắt buộc"
+      }
+    },
+    "confirm_new_password": {
+      "label": "Xác nhận mật khẩu mới",
+      "placeholder": "Nhập lại mật khẩu mới",
+      "validation": {
+        "mismatch": "Mật khẩu xác nhận không khớp",
+        "required": "Vui lòng xác nhận mật khẩu mới"
+      }
+    },
+    "backToLogin": "Quay lại đăng nhập",
+    "emailNotFound": "Không tìm thấy email. Vui lòng kiểm tra và thử lại.",
+    "action": {
+      "code": {
+        "loading": "Đang xác thực...",
+        "send": "Xác thực"
+      },
+      "email": {
+        "loading": "Đang gửi mã...",
+        "send": "Gửi mã"
+      },
+      "reset": {
+        "loading": "Đang xác nhận...",
+        "reset": "Xác nhận"
+      }
+    }
+  },
+  "Auth": {
+    "unauthenticated": {
+      "title": "Bạn chưa đăng nhập",
+      "message": "Vui lòng đăng nhập để tiếp tục.",
+      "login": "Đăng nhập"
+    }
+  },
+  "Sidebar": {
+    "title": "Bảng điều khiển",
+    "categories": "Danh mục",
+    "best_seller": "Bán chạy nhất",
+    "new_product": "Sản phẩm mới",
+    "about_us": "Về chúng tôi",
+    "store_location": "Cửa hàng"
+  },
+  "Marketing": {
+    "categories": {
+      "noCategories": "Không có danh mục nào."
+    },
+    "bestSellers": {
+      "title": "Bán chạy nhất",
+      "badgeText": "Bán Chạy",
+      "noProducts": "Không có sản phẩm bán chạy nào."
+    },
+    "newestProducts": {
+      "title": "Sản phẩm mới nhất",
+      "badgeText": "Mới nhất",
+      "noProducts": "Không có sản phẩm mới nào."
+    },
+    "heroBanner": {
+      "title": "Các sản phẩm mới",
+      "description": "Thiết kế bởi đội ngũ sáng tạo của chúng tôi, bộ sưu tập lần này mang hơi thở đường phố hiện đại, kết hợp cùng nét tinh giản đầy tinh tế  dành cho người đàn ông biết mình muốn gì.",
+      "buyNow": "Mua ngay"
+    },
+    "sectionHeader": {
+      "allProducts": "Tất cả sản phẩm"
+    },
+    "product_details": {
+      "product_infor": {
+        "solded": "Đã bán",
+        "colors": "Màu sắc",
+        "sizes": "Kích cỡ",
+        "quantity": "Số lượng",
+        "desc": "Mô tả sản phẩm",
+        "product_actions": {
+          "add_to_cart": "Thêm vào giỏ hàng",
+          "buy_now": "Mua ngay"
+        }
+      },
+      "reviews": {
+        "title": "Đánh giá",
+        "no_reviews": "Chưa có đánh giá nào cho sản phẩm này.",
+        "write_review": "Viết đánh giá",
+        "images_preview": {
+          "title": "Xem trước hình ảnh đánh giá",
+          "review_date": "Ngày đánh giá",
+          "images_in_this_review": "Hình ảnh trong đánh giá này"
+        }
+      },
+      "recommendations": {
+        "title": "Có thể bạn sẽ thích",
+        "no_recommendations": "Không có sản phẩm gợi ý nào."
+      },
+      "product_not_found": "Không tìm thấy sản phẩm."
+    },
+    "noProductsFound": "Không tìm thấy sản phẩm nào"
+  },
+  "Order": {
+    "title": "Xác nhận đơn hàng",
+    "action": "Đặt hàng",
+    "order_annouce": {
+      "order_code": "Mã Đơn Hàng",
+      "success": {
+        "title": "Thanh toán thành công",
+        "message": "Bạn đã thanh toán bằng VN pay thành công, vui lòng kiểm tra đơn hàng trong mục orders"
+      },
+      "failure": {
+        "title": "Thanh toán thất bại",
+        "message": "Thanh toán thất bại. Vui lòng kiểm tra đơn hàng trong mục orders để thanh toán lại"
+      },
+      "action": {
+        "close": "Đóng",
+        "go_to_orders": "Đến đơn hàng của tôi"
+      }
+    },
+    "delivery_info": {
+      "title": "Giao hàng",
+      "info_receiver": {
+        "name": "Họ và tên",
+        "address": "Địa chỉ nhận hàng",
+        "phone": "Số điện thoại"
+      },
+      "no_address": "Bạn chưa có địa chỉ nào. Vui lòng thêm địa chỉ mới.",
+      "action": {
+        "add_address": "Thêm địa chỉ",
+        "edit_address": "Chỉnh sửa"
+      }
+    },
+    "payment_display": {
+      "selected_discount": "Chọn mã giảm giá",
+      "calcultating": "Đang tính..."
+    },
+    "promotion": {
+      "title": "Mã giảm giá",
+      "placeholder": "Chọn mã giảm giá",
+      "no_promotion": "Không có mã giảm giá nào"
+    },
+    "payment_methods": {
+      "header": "Thanh toán",
+      "title": "Phương thức thang toán",
+      "cash": "Thanh toán khi nhận hàng",
+      "vnpay": "Thanh toán qua VNPAY"
+    },
+    "payment_summary": {
+      "title": "Chi tiết thanh toán",
+      "sub_total": "Tạm tính",
+      "shipping_fee": "Phí vận chuyển",
+      "promotion": "Mã giảm giá",
+      "total": "Thành tiền ",
+      "calcultating": "Đang tính..."
+    },
+    "product_list": {
+      "title": "Sản phẩm",
+      "color": "Màu sắc",
+      "size": "Kích thước",
+      "quanity": "Số lượng"
+    }
+  },
+  "Footer": {
+    "brand": {
+      "title": "Adam Store lắng nghe bạn!",
+      "description": "Chúng tôi luôn trân trọng và mong đợi nhận được mọi ý kiến đóng góp từ khách hàng để có thể nâng cấp trải nghiệm dịch vụ và sản phẩm tốt hơn nữa.",
+      "feedbackButton": "Đóng góp ý kiến"
+    },
+    "contact": {
+      "hotline": "Hotline: 19001004 446",
+      "hours": {
+        "weekdays": "Thứ 2 - Thứ 6: 8h - 20h",
+        "weekends": "Thứ 7 - Chủ nhật: 8h - 13h"
+      }
+    },
+    "social": {
+      "title": "THEO DÕI CHÚNG TÔI",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "community": "Cộng đồng"
+    },
+    "policies": {
+      "title": "CHÍNH SÁCH",
+      "return": "Chính sách đổi trả",
+      "shipping": "Chính sách vận chuyển",
+      "privacy": "Chính sách bảo mật",
+      "delivery": "Chính sách giao hàng"
+    },
+    "customerCare": {
+      "title": "CHĂM SÓC KHÁCH HÀNG",
+      "sizeGuide": "Hướng dẫn chọn size",
+      "careInstructions": "Hướng dẫn bảo quản",
+      "faq": "Câu hỏi thường gặp",
+      "contact": "Liên hệ"
+    },
+    "about": {
+      "title": "VỀ ADAM STORE",
+      "story": "Câu chuyện của chúng tôi",
+      "careers": "Tuyển dụng",
+      "news": "Tin tức",
+      "sustainability": "Phát triển bền vững"
+    },
+    "branches": {
+      "title": "ĐỊA CHỈ CHI NHÁNH",
+      "phone": "Tel"
+    }
+  },
+  "Header": {
+    "search": {
+      "placeholder": "Tìm kiếm sản phẩm...",
+      "noResults": "Không tìm thấy sản phẩm nào"
+    },
+    "cart": {
+      "title": "Giỏ hàng của bạn",
+      "viewCart": "Giỏ hàng của bạn",
+      "allProducts": "Tất cả sản phẩm",
+      "empty": {
+        "title": "Giỏ hàng của bạn đang trống",
+        "desc": "Có vẻ như bạn chưa thêm bất kỳ sản phẩm nào vào giỏ hàng. Hãy bắt đầu mua sắm và bổ sung những sản phẩm yêu thích của bạn vào giỏ hàng!",
+        "action": "Tiếp tục mua sắm"
+      },
+      "buyNow": "Mua ngay",
+      "subtotal": "Tạm tính",
+      "products": "sản phẩm",
+      "selected": "Đã Chọn",
+      "checkOut": {
+        "title": "Tổng đơn hàng ({count} sản phẩm)",
+        "productFeeTotal": "Tổng tiền hàng",
+        "shippingFee": "Phí vận chuyển",
+        "total": "Tổng cộng",
+        "action": {
+          "order": "Đặt hàng",
+          "continue_to_buy": "Tiếp tục mua sắm"
+        }
+      },
+      "color": "Màu sắc",
+      "size": "Kích thước",
+      "remove": "Xóa",
+      "deleteAll": "Xóa tất cả",
+      "confirm_to_delete": "Bạn muốn xóa sản phẩm khỏi giỏ hàng ?",
+      "action": {
+        "confirm": "Tiếp tục",
+        "cancel": "Hủy"
+      }
+    },
+    "user": {
+      "welcome": "Chào mừng",
+      "login": "Đăng nhập",
+      "register": "Đăng ký",
+      "profile": "Hồ sơ",
+      "logout": "Đăng xuất",
+      "myorder": "Đơn hàng của tôi",
+      "adminDashboard": "Quản trị hệ thống"
+    }
+  },
+  "Profile": {
+    "tabs": {
+      "info": "Hồ sơ cá nhân",
+      "addresses": "Địa chỉ",
+      "change_password": "Đổi mật khẩu"
+    },
+    "title": "Thông tin tài khoản",
+    "personal_info": {
+      "title": "Thông tin cá nhân",
+      "description": "Cập nhật thông tin cá nhân của bạn",
+      "edit_profile": "Chỉnh sửa hồ sơ",
+      "change_password": "Đổi mật khẩu",
+      "manage_addresses": "Quản lý địa chỉ",
+      "name": {
+        "label": "Họ tên",
+        "placeholder": "Nhập tên"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Nhập email"
+      },
+      "sex": {
+        "label": "Giới tính",
+        "placeholder": "Chọn giới tính",
+        "male": "Nam",
+        "female": "Nữ",
+        "other": "Khác"
+      },
+      "phone": {
+        "label": "Số điện thoại",
+        "placeholder": "Nhập số điện thoại"
+      },
+      "dob": {
+        "label": "Ngày sinh",
+        "placeholder": "Chọn ngày sinh"
+      },
+      "action": {
+        "save": "Lưu thay đổi",
+        "cancel": "Hủy",
+        "edit": "Chỉnh sửa",
+        "change_avatar": "Thay đổi avatar",
+        "uploading": "Đang tải lên..."
+      }
+    },
+    "change_password": {
+      "title": "Đổi mật khẩu",
+      "description": "Đảm bảo tài khoản của bạn an toàn bằng cách sử dụng mật khẩu mạnh và duy nhất.",
+      "current_password": {
+        "label": "Mật khẩu hiện tại",
+        "placeholder": "Nhập mật khẩu hiện tại",
+        "validation": {
+          "required": "Mật khẩu hiện tại là bắt buộc"
+        }
+      },
+      "new_password": {
+        "label": "Mật khẩu mới",
+        "placeholder": "Nhập mật khẩu mới",
+        "validation": {
+          "minLength": "Mật khẩu phải có ít nhất {length} ký tự",
+          "required": "Mật khẩu mới là bắt buộc"
+        }
+      },
+      "confirm_new_password": {
+        "label": "Xác nhận mật khẩu mới",
+        "placeholder": "Nhập lại mật khẩu mới",
+        "validation": {
+          "mismatch": "Mật khẩu xác nhận không khớp",
+          "required": "Vui lòng xác nhận mật khẩu mới"
+        }
+      },
+      "action": {
+        "save": "Lưu thay đổi",
+        "cancel": "Hủy",
+        "updating": "Đang cập nhật..."
+      },
+      "success": {
+        "title": "Đổi mật khẩu thành công",
+        "message": "Mật khẩu của bạn đã được cập nhật thành công."
+      },
+      "failed": {
+        "title": "Đổi mật khẩu thất bại",
+        "message": "Đã xảy ra lỗi trong quá trình đổi mật khẩu. Vui lòng thử lại."
+      },
+      "empty_field": {
+        "title": "Vui lòng điền đầy đủ mật khẩu",
+        "message": "Vui lòng điền đầy đủ mật khẩu cũ và mật khẩu mới."
+      },
+      "incorrect_current_password": {
+        "title": "Mật khẩu hiện tại không đúng",
+        "message": "Vui lòng kiểm tra lại mật khẩu hiện tại và thử lại."
+      },
+      "same_password": {
+        "title": "Mật khẩu mới không được trùng với mật khẩu hiện tại",
+        "message": "Vui lòng chọn mật khẩu mới khác với mật khẩu hiện tại."
+      },
+      "missmatch": {
+        "title": "Mật khẩu mới và xác nhận mật khẩu không khớp",
+        "message": "Vui lòng đảm bảo mật khẩu mới và xác nhận mật khẩu khớp nhau."
+      }
+    },
+    "address": {
+      "title": "Địa chỉ của tôi",
+      "description": "Quản lý địa chỉ giao hàng của bạn",
+      "add_address": "Thêm địa chỉ mới",
+      "edit_address": "Chỉnh sửa địa chỉ",
+      "no_address": "Không có địa chỉ nào cả.",
+      "address": "Địa chỉ",
+      "full_name": {
+        "label": "Họ và tên",
+        "placeholder": "Nhập họ và tên",
+        "validation": {
+          "required": "Họ và tên là bắt buộc"
+        }
+      },
+      "phone": {
+        "label": "Số điện thoại",
+        "placeholder": "Nhập số điện thoại",
+        "validation": {
+          "required": "Số điện thoại là bắt buộc",
+          "invalid": "Số điện thoại bắt đầu bằng 0, chỉ chứa các chữ số và có đủ 10 ký tự."
+        }
+      },
+      "address_line1": {
+        "label": "Địa chỉ cụ thể",
+        "placeholder": "Nhập địa chỉ cụ thể",
+        "validation": {
+          "required": "Địa chỉ dòng 1 là bắt buộc"
+        }
+      },
+      "address_line2": {
+        "label": "Địa chỉ dòng 2",
+        "placeholder": "Nhập địa chỉ dòng 2 (tùy chọn)"
+      },
+      "city": {
+        "label": "Tỉnh/Thành phố",
+        "placeholder": "Chọn tỉnh thành phố",
+        "validation": {
+          "required": "Thành phố là bắt buộc"
+        }
+      },
+      "district": {
+        "label": "Quận/Huyện/Thị xã",
+        "placeholder": "Chọn quận/Huyện/Thị xã",
+        "validation": {
+          "required": "Quận/Huyện là bắt buộc"
+        }
+      },
+      "ward": {
+        "label": "Xã/Phường/Thị trấn",
+        "placeholder": "Chọn xã/Phường/Thị trấn",
+        "validation": {
+          "required": "Phường/Xã là bắt buộc"
+        }
+      },
+      "set_default": {
+        "title": "Mặc định",
+        "label": "Đặt làm địa chỉ mặc định"
+      },
+      "validation": {
+        "required_fields": "Vui lòng nhập đủ các thông tin"
+      },
+      "choose": {
+        "title": "Chọn địa chỉ",
+        "description": "Chọn một trong các địa chỉ bạn đã lưu"
+      },
+      "success": {
+        "title_add": "Thêm địa chỉ thành công",
+        "message_add": "Thêm địa chỉ thành công",
+        "title_update": "Cập nhật địa chỉ thành công",
+        "message_update": "Sửa địa chỉ thành công",
+        "title_delete": "Xóa địa chỉ thành công",
+        "message_delete": "Địa chỉ của bạn đã được xóa thành công.",
+        "message_update_order": "Cập nhập địa chỉ thành công"
+      },
+      "failed": {
+        "title": "Thao tác thất bại",
+        "message": "Lỗi khi thêm/sửa địa chỉ !",
+        "message_select": "Lỗi khi chọn địa chỉ"
+      },
+      "action": {
+        "add": "Thêm địa chỉ",
+        "save": "Lưu địa chỉ",
+        "cancel": "Hủy",
+        "delete": "Xóa",
+        "confirm_delete": "Bạn có chắc chắn muốn xóa địa chỉ này không ?",
+        "confirm_change": "Bạn có chắc chắn muốn thay đổi địa chỉ này không ?"
+      }
+    },
+    "my_orders": {
+      "tabs": {
+        "all": "Tất cả",
+        "pending": "Đơn hàng chờ xác nhận",
+        "processing": "Đơn hàng đang xử lý",
+        "shipped": "Đơn hàng đã gửi đi",
+        "delivered": "Đơn hàng đã giao",
+        "canceled": "Đơn hàng đã hủy"
+      },
+      "title": "Đơn hàng của tôi",
+      "no_orders": "Bạn chưa có đơn hàng nào.",
+      "order_id": "Mã đơn hàng",
+      "date": "Ngày",
+      "status": "Trạng thái",
+      "total": "Tổng cộng",
+      "items": "sản phẩm",
+      "view_details": "Xem chi tiết",
+      "actions": {
+        "view_more": "Xem thêm",
+        "retry_payment": "Thanh toán lại",
+        "change_address": "Thay đổi địa chỉ nhận hàng",
+        "cancel_order": "Hủy đơn hàng",
+        "wait": "Chờ ",
+        "confirm_received": "Xác nhận đã nhận hàng",
+        "contact_us": "Liên hệ chúng tôi",
+        "buy_again": "Mua lại"
+      },
+      "summary": {
+        "total_amount": "Tổng số tiền ({count} sản phẩm)"
+      },
+      "confirm": {
+        "cancel_order": "Bạn có chắc muốn huỷ đơn hàng ?"
+      },
+      "messages": {
+        "cancel_success": "Hủy đơn hàng thành công"
+      },
+      "review": {
+        "title": "Đánh giá sản phẩm",
+        "view_review": "Xem đánh giá",
+        "write_review": "Đánh giá",
+        "loading": "Loading . . .",
+        "product": {
+          "color": "Màu",
+          "size": "Size",
+          "quantity": "Số lượng"
+        },
+        "rating": {
+          "quality_label": "Chất lượng sản phẩm"
+        },
+        "content": {
+          "label": "Nội dung đánh giá",
+          "placeholder": "Hãy chia sẻ trải nghiệm của bạn với những người mua khác nhé."
+        },
+        "images": {
+          "add_button": "Thêm hình ảnh"
+        },
+        "actions": {
+          "cancel": "Hủy bỏ",
+          "complete": "Hoàn thành",
+          "update": "Chỉnh sửa"
+        },
+        "messages": {
+          "upload_success": "Tải hình ảnh thành công",
+          "upload_error": "Có lỗi xảy ra khi tải hình ảnh",
+          "create_success": "Đánh giá sản phẩm thành công",
+          "update_success": "Chỉnh sửa đánh giá sản phẩm thành công"
+        }
+      },
+      "order_details": {
+        "title": "Chi tiết đơn hàng",
+        "product_list": {
+          "title": "Sản phẩm",
+          "color": "Màu sắc",
+          "size": "Kích thước",
+          "quantity": "Số lượng",
+          "price": "Giá"
+        },
+        "shipping_info": {
+          "title": "Thông tin giao hàng",
+          "name": "Họ và tên",
+          "address": "Địa chỉ",
+          "phone": "Số điện thoại"
+        },
+        "payment_info": {
+          "title": "Thông tin thanh toán",
+          "method": "Phương thức thanh toán",
+          "status": "Trạng thái thanh toán"
+        },
+        "summary": {
+          "title": "Tóm tắt đơn hàng",
+          "sub_total": "Tạm tính",
+          "shipping_fee": "Phí vận chuyển",
+          "promotion": "Mã giảm giá",
+          "total": "Tổng cộng"
+        },
+        "back_to_orders": "Quay lại đơn hàng của tôi",
+        "retry_payment": {
+          "title": "Thanh toán lại",
+          "failed": "Không thể tạo liên kết thanh toán. Vui lòng thử lại.",
+          "error": "Có lỗi xảy ra khi tạo liên kết thanh toán ."
+        }
+      }
+    }
+  },
+  "Admin": {
+    "topsell": {
+      "title": "Các sản phẩm bán chạy",
+      "retry": "Thử lại",
+      "cannotLoad": "Không thể tải dữ liệu",
+      "cannotLoadDetail": "Đã xảy ra lỗi khi tải danh sách sản phẩm bán chạy",
+      "noData": "Không có dữ liệu sản phẩm bán chạy",
+      "tryChangeRange": "Thử thay đổi khoảng thời gian để xem dữ liệu",
+      "name": "Tên sản phẩm",
+      "sold": "Đã bán",
+      "revenue": "Doanh thu",
+      "viewAll": "Xem tất cả sản phẩm"
+    },
+    "ACTIVE": "Hoạt động",
+    "INACTIVE": "Không hoạt động",
+    "dashboard": {
+      "noRevenueData": "Không có dữ liệu doanh thu",
+      "title": "Tổng Quan",
+      "welcome": "Chào mừng đến với bảng điều khiển quản trị. Đây là những gì đang diễn ra với cửa hàng của bạn hôm nay.",
+      "overview": {
+        "title": "Tổng quan",
+        "description": "Doanh thu hàng tháng trong năm hiện tại",
+        "button": "Xuất doanh thu",
+        "loading": "Đang xuất..."
+      },
+      "recentOrders": {
+        "title": "Đơn hàng gần đây",
+        "description": "Những đơn hàng mới nhất từ khách hàng của bạn"
+      },
+      "topProducts": {
+        "title": "Sản phẩm bán chạy nhất",
+        "description": "Những sản phẩm hoạt động tốt nhất của bạn trong tháng này"
+      }
+    },
+    "navigation": {
+      "dashboard": "Tổng quan",
+      "products": "Sản phẩm",
+      "search": "Tìm kiếm",
+      "orders": "Đơn hàng",
+      "users": "Người dùng",
+      "branches": "Chi nhánh",
+      "colors": "Màu sắc",
+      "sizes": "Kích cỡ",
+      "promotions": "Khuyến mãi",
+      "files": "Tệp tin",
+      "categories": "Danh mục",
+      "chat": "Trò chuyện",
+      "paymentHistory": "Lịch sử thanh toán"
+    },
+    "products": {
+      "productUpdated": "Sản phẩm đã được cập nhật thành công",
+      "restorePayment": "Khôi phục",
+      "updateProductTitle": "Cập nhật sản phẩm",
+      "updateProduct": "Cập nhật sản phẩm",
+      "title": "Quản lý sản phẩm",
+      "variantsDescription": "Quản lý sản phẩm bao gồm biến thể, màu sắc, kích cỡ, giá cả và tồn kho",
+      "name": "Tên sản phẩm",
+      "price": "Giá",
+      "stock": "Tồn kho",
+      "images": "Hình ảnh",
+      "sizes": "Kích cỡ",
+      "soldQuantity": "Số lượng đã bán",
+      "variantCount": "Số biến thể",
+      "status": "Trạng thái",
+      "selectProduct": "Chọn sản phẩm",
+      "selectColor": "Chọn màu sắc",
+      "selectSize": "Chọn kích cỡ",
+      "sku": "Mã SKU",
+      "weight": "Trọng lượng",
+      "dimensions": "Kích thước",
+      "tags": "Thẻ",
+      "featured": "Nổi bật",
+      "published": "Đã xuất bản",
+      "draft": "Bản nháp",
+      "outOfStock": "Hết hàng",
+      "inStock": "Còn hàng",
+      "lowStock": "Sắp hết hàng",
+      "totalProducts": "Tổng sản phẩm",
+      "totalVariants": "Tổng biến thể",
+      "averagePrice": "Giá trung bình",
+      "totalStock": "Tổng tồn kho",
+      "activeProducts": "hoạt động",
+      "inactiveProducts": "không hoạt động",
+      "availableProducts": "sản phẩm có sẵn",
+      "allColorsSizes": "Tất cả màu sắc và kích cỡ",
+      "acrossAllVariants": "Trên tất cả biến thể",
+      "cancel": "Hủy bỏ",
+      "save": "Lưu",
+      "saving": "Đang lưu...",
+      "createVariant": "Tạo biến thể",
+      "updateVariant": "Cập nhật biến thể",
+      "deleteVariant": "Xóa biến thể",
+      "restoreVariant": "Khôi phục biến thể",
+      "deleteVariantConfirm": "Bạn có chắc chắn muốn xóa biến thể sản phẩm này không?",
+      "restoreVariantConfirm": "Bạn có chắc chắn muốn khôi phục biến thể sản phẩm này không?",
+      "deleteProductConfirm": "Bạn có chắc chắn muốn xóa sản phẩm này không?",
+      "restoreProductConfirm": "Bạn có chắc chắn muốn khôi phục sản phẩm này không?",
+      "addVariantDescription": "Tạo biến thể sản phẩm mới với màu sắc, kích cỡ, giá và số lượng cụ thể",
+      "editVariantDescription": "Cập nhật thông tin biến thể sản phẩm",
+      "viewDetails": "Chi tiết",
+      "productVariants": "Biến thể sản phẩm",
+      "noVariants": "Không có biến thể nào",
+      "noProductsFound": "Không tìm thấy sản phẩm nào",
+      "noProductsDescription": "Tạo sản phẩm đầu tiên để bắt đầu",
+      "productName": "Tên sản phẩm",
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "addVariantTitle": "Thêm biến thể sản phẩm",
+      "editVariantTitle": "Sửa biến thể sản phẩm",
+      "confirm": "Xác nhận",
+      "add": "Thêm",
+      "manageProductVariants": "Quản lý biến thể cho sản phẩm này",
+      "productVariantInfo": "Quản lý biến thể cho sản phẩm",
+      "refreshing": "Đang làm mới...",
+      "productsTitle": "Quản lý sản phẩm",
+      "productsDescription": "Quản lý sản phẩm bao gồm biến thể, màu sắc, kích cỡ, giá cả và tồn kho",
+      "searchProducts": "Tìm kiếm sản phẩm...",
+      "addProduct": "Thêm sản phẩm",
+      "productNotFound": "Không tìm thấy sản phẩm",
+      "back": "Quay lại",
+      "category": "Danh mục",
+      "categoryShirt": "Áo phông",
+      "reviews": "Đánh giá",
+      "noVariantsFound": "Không tìm thấy biến thể nào",
+      "itemsPerPage": "Số mục mỗi trang",
+      "showingResults": "Hiển thị",
+      "of": "của",
+      "variants": "biến thể",
+      "noImagesAvailable": "Không có hình ảnh",
+      "refreshSuccess": "Dữ liệu đã được làm mới thành công",
+      "refreshError": "Không thể làm mới dữ liệu",
+      "variantsTitle": "Biến thể sản phẩm",
+      "refresh": "Làm mới",
+      "addVariant": "Thêm ",
+      "productDetails": "Chi tiết sản phẩm",
+      "editProduct": "Chỉnh sửa",
+      "rating": "Đánh giá",
+      "colors": "Màu sắc",
+      "description": "Mô tả sản phẩm",
+      "id": "ID",
+      "product": "Sản phẩm",
+      "quantity": "Số lượng",
+      "size": "Kích cỡ",
+      "color": "Màu sắc",
+      "actions": "Hành động",
+      "editVariant": "Chỉnh sửa biến thể",
+      "addProductTitle": "Thêm sản phẩm",
+      "enterProductName": "Nhập tên sản phẩm",
+      "enterDescription": "Nhập mô tả sản phẩm",
+      "image": "Hình ảnh",
+      "uploadImage": "Tải lên hình ảnh",
+      "productCreated": "Sản phẩm đã được tạo thành công",
+      "selectCategory": "Chọn danh mục",
+      "deleteProduct": "Xóa sản phẩm"
+    },
+    "categories": {
+      "categoriesTitle": "Quản lý danh mục",
+      "categoriesDescription": "Quản lý danh mục sản phẩm và phân loại",
+      "addCategory": "Thêm danh mục",
+      "editCategory": "Chỉnh sửa danh mục",
+      "categoryName": "Tên danh mục",
+      "enterCategoryName": "Nhập tên danh mục",
+      "enterDescription": "Nhập mô tả danh mục",
+      "changeImage": "Thay đổi hình ảnh",
+      "uploadImage": "Tải lên hình ảnh",
+      "totalCategories": "Tổng danh mục",
+      "activeCategories": "Danh mục hoạt động",
+      "inactiveCategories": "Danh mục không hoạt động",
+      "currentPage": "Trang hiện tại",
+      "noCategoriesFound": "Không tìm thấy danh mục nào",
+      "noCategoriesDescription": "Tạo danh mục đầu tiên để bắt đầu",
+      "categoryCreated": "Danh mục đã được tạo thành công",
+      "categoryUpdated": "Danh mục đã được cập nhật thành công",
+      "categoryDeleted": "Danh mục đã được xóa thành công",
+      "categoryRestored": "Danh mục đã được khôi phục thành công",
+      "deleteCategory": "Xóa danh mục",
+      "id": "ID",
+      "description": "Mô tả",
+      "image": "Hình ảnh",
+      "status": "Trạng thái",
+      "createdAt": "Ngày tạo",
+      "actions": "Hành động",
+      "refresh": "Làm mới",
+      "cancel": "Hủy",
+      "create": "Tạo",
+      "update": "Cập nhật",
+      "saving": "Đang lưu...",
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "deletePayment": "Xóa"
+    },
+    "status": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Ngừng hoạt động",
+      "SUSPENDED": "Tạm khóa"
+    },
+    "users": {
+      "headers": {
+        "id": "ID",
+        "avatar": "Avatar",
+        "name": "Tên",
+        "email": "Email",
+        "gender": "Giới tính",
+        "dob": "Sinh nhật",
+        "roles": "Vai trò",
+        "status": "Trạng thái",
+        "actions": "Hành động"
+      },
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "title": "Quản lý người dùng",
+      "description": "Quản lý người dùng hệ thống",
+      "addUser": "Thêm người dùng",
+      "editUser": "Sửa người dùng",
+      "userDetails": "Chi tiết người dùng",
+      "firstName": "Tên",
+      "lastName": "Họ",
+      "email": "Email",
+      "phone": "Số điện thoại",
+      "role": "Vai trò",
+      "avatar": "Ảnh đại diện",
+      "joinDate": "Ngày tham gia",
+      "lastLogin": "Lần đăng nhập cuối",
+      "verified": "Đã xác thực",
+      "blocked": "Đã khóa",
+      "admin": "Quản trị viên",
+      "customer": "Khách hàng",
+      "moderator": "Điều hành viên",
+      "searchPlaceholder": "Tìm kiếm theo tên hoặc email...",
+      "noUsersFound": "Không tìm thấy người dùng",
+      "noRoles": "Không có vai trò",
+      "openMenu": "Mở menu",
+      "gender": {
+        "title": "Giới tính",
+        "placeholder": "Chọn giới tính",
+        "MALE": "Nam",
+        "FEMALE": "Nữ",
+        "Other": "Khác"
+      },
+      "modalDescriptionEdit": "Cập nhật thông tin người dùng và vai trò.",
+      "modalDescriptionCreate": "Tạo tài khoản người dùng mới với vai trò.",
+      "nameLabel": "Tên người dùng",
+      "namePlaceholder": "Nhập tên người dùng",
+      "emailPlaceholder": "Nhập email",
+      "dobLabel": "Ngày sinh",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholder": "Nhập mật khẩu",
+      "confirmPasswordLabel": "Nhập lại mật khẩu",
+      "confirmPasswordPlaceholder": "Nhập lại mật khẩu",
+      "cancelButton": "Hủy bỏ",
+      "saveButtonLoading": "Đang lưu...",
+      "updateButton": "Cập nhật",
+      "confirmButton": "Xác nhận",
+      "toastUpdateSuccess": "Cập nhật người dùng thành công",
+      "toastUpdateError": "Không thể cập nhật người dùng",
+      "toastCreateSuccess": "Tạo người dùng thành công",
+      "toastCreateError": "Không thể tạo người dùng",
+      "toastFetchRolesError": "Không thể tải vai trò"
+    },
+    "branches": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "title": "Quản lý chi nhánh",
+      "description": "Quản lý chi nhánh và địa điểm cửa hàng",
+      "addBranch": "Thêm chi nhánh",
+      "editBranch": "Sửa chi nhánh",
+      "branchName": "Tên chi nhánh",
+      "address": "Địa chỉ",
+      "phone": "Số điện thoại",
+      "manager": "Quản lý",
+      "openingHours": "Giờ mở cửa",
+      "coordinates": "Tọa độ",
+      "totalBranches": "Tổng chi nhánh",
+      "activeBranches": "Chi nhánh hoạt động",
+      "inactiveBranches": "Chi nhánh không hoạt động",
+      "activeStoreLocations": "Địa điểm cửa hàng đang hoạt động",
+      "currentlyOperational": "Hiện đang hoạt động",
+      "temporarilyClosed": "Tạm thời đóng cửa",
+      "storeBranches": "Chi nhánh cửa hàng",
+      "listOfAllBranches": "Danh sách tất cả chi nhánh cửa hàng và thông tin của chúng",
+      "noBranchesFound": "Không tìm thấy chi nhánh nào",
+      "id": "ID",
+      "name": "Tên",
+      "location": "Địa chỉ",
+      "phoneNumber": "Số điện thoại",
+      "status": "Trạng thái",
+      "creator": "Người tạo",
+      "actions": "Hành động",
+      "refresh": "Làm mới",
+      "createNewBranch": "Tạo chi nhánh mới",
+      "updateBranchInfo": "Cập nhật thông tin chi nhánh bên dưới.",
+      "addNewBranch": "Thêm chi nhánh mới vào hệ thống.",
+      "cancel": "Hủy",
+      "create": "Tạo",
+      "update": "Cập nhật",
+      "deleteBranch": "Xóa",
+      "restoreBranch": "Khôi phục",
+      "deleteBranchConfirm": "Bạn có chắc chắn muốn xóa chi nhánh này không?"
+    },
+    "sizes": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "title": "Quản lý kích cỡ",
+      "description": "Quản lý kích cỡ sản phẩm",
+      "addSize": "Thêm kích cỡ",
+      "editSize": "Sửa kích cỡ",
+      "sizeName": "Tên kích cỡ",
+      "sizeCode": "Mã kích cỡ",
+      "measurements": "Số đo",
+      "totalSizes": "Tổng số kích cỡ",
+      "availableProductSizes": "Kích cỡ sản phẩm có sẵn",
+      "currentPage": "Trang hiện tại",
+      "ofPages": "của {totalPages} trang",
+      "itemsPerPage": "Mục trên mỗi trang",
+      "showingOnCurrentPage": "hiển thị trên trang hiện tại",
+      "productSizes": "Kích cỡ sản phẩm",
+      "listOfAllAvailableSizes": "Danh sách tất cả kích cỡ sản phẩm có sẵn",
+      "noSizesFound": "Không tìm thấy kích cỡ nào",
+      "id": "ID",
+      "name": "Tên",
+      "refresh": "Làm mới"
+    },
+    "colors": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "title": "Quản lý màu sắc",
+      "description": "Quản lý màu sắc và biến thể sản phẩm",
+      "addColor": "Thêm màu",
+      "editColor": "Sửa màu",
+      "deleteColor": "Xóa",
+      "restoreColor": "Khôi phục",
+      "colorName": "Nhập tên màu",
+      "totalColors": "Tổng số màu",
+      "activeColors": "Màu đang hoạt động",
+      "inactiveColors": "Màu không hoạt động",
+      "availableProductColors": "Màu sản phẩm có sẵn",
+      "currentlyActive": "Hiện đang hoạt động",
+      "temporarilyDisabled": "Tạm thời vô hiệu hóa",
+      "productColors": "Màu sản phẩm",
+      "listOfAllColors": "Danh sách tất cả màu sản phẩm có sẵn",
+      "noColorsFound": "Không tìm thấy màu nào",
+      "id": "ID",
+      "name": "Tên màu sắc",
+      "color": "Màu",
+      "colorValue": "Giá trị màu",
+      "status": "Trạng thái",
+      "creator": "Người tạo",
+      "actions": "Hành động",
+      "refresh": "Làm mới",
+      "createNewColor": "Tạo màu mới",
+      "updateColorInfo": "Cập nhật thông tin màu bên dưới.",
+      "addNewColor": "Thêm màu mới vào hệ thống.",
+      "cancel": "Hủy",
+      "create": "Tạo",
+      "update": "Cập nhật",
+      "deleteColorConfirm": "Bạn có chắc chắn muốn xóa màu này không?",
+      "colorPreviewNote": "Xem trước màu được tạo dựa trên tên. Các tên màu phổ biến như 'đỏ', 'xanh', 'lục' sẽ hiển thị màu chuẩn của chúng."
+    },
+    "orders": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "noRecentOrders": "Không có đơn hàng gần đây",
+      "title": "Quản lý đơn hàng",
+      "description": "Quản lý đơn hàng khách hàng và trạng thái đơn hàng",
+      "totalOrders": "Tổng đơn hàng",
+      "pendingOrders": "Đơn hàng chờ xử lý",
+      "completedOrders": "Đơn hàng hoàn thành",
+      "cancelledOrders": "Đơn hàng đã hủy",
+      "processingOrders": "Đơn hàng đang xử lý",
+      "shippedOrders": "Đơn hàng đã gửi",
+      "deliveredOrders": "Đơn hàng đã giao",
+      "recentOrders": "Đơn hàng gần đây",
+      "orderHistory": "Lịch sử đơn hàng",
+      "noOrdersFound": "Không tìm thấy đơn hàng nào",
+      "orderId": "Mã đơn hàng",
+      "customer": "Khách hàng",
+      "customerName": "Tên khách hàng",
+      "total": "Tổng tiền",
+      "status": "Trạng thái",
+      "items": "Sản phẩm",
+      "date": "Ngày",
+      "orderDate": "Ngày đặt hàng",
+      "actions": "Hành động",
+      "viewDetails": "Xem chi tiết",
+      "editOrder": "Sửa đơn hàng",
+      "cancelOrder": "Hủy đơn hàng",
+      "deleteOrder": "Xóa",
+      "restoreOrder": "Khôi phục",
+      "pending": "Chờ xử lý",
+      "processing": "Đang xử lý",
+      "shipped": "Đã gửi",
+      "delivered": "Đã giao",
+      "cancelled": "Đã hủy",
+      "allStatus": "Tất cả trạng thái",
+      "filterByStatus": "Lọc theo trạng thái",
+      "searchOrders": "Tìm kiếm đơn hàng...",
+      "refresh": "Làm mới",
+      "deleteOrderConfirm": "Bạn có chắc chắn muốn xóa đơn hàng này không?",
+      "cancelOrderConfirm": "Bạn có chắc chắn muốn hủy đơn hàng này không?",
+      "orderDeletedSuccess": "Xóa đơn hàng thành công",
+      "orderCancelledSuccess": "Hủy đơn hàng thành công",
+      "failedToDeleteOrder": "Không thể xóa đơn hàng",
+      "failedToCancelOrder": "Không thể hủy đơn hàng",
+      "showingResults": "Hiển thị {start} đến {end} trong tổng số {total} đơn hàng",
+      "itemsCount": "{count} sản phẩm",
+      "address": "Địa chỉ",
+      "shippingAddress": "Địa chỉ giao hàng",
+      "customerInfo": "Thông tin khách hàng",
+      "deliveryAddress": "Địa chỉ giao hàng",
+      "orderItems": "Sản phẩm trong đơn hàng",
+      "color": "Màu sắc",
+      "size": "Kích thước",
+      "quantity": "Số lượng"
+    },
+    "paymentHistory": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "title": "Lịch sử thanh toán",
+      "description": "Quản lý giao dịch thanh toán và lịch sử",
+      "totalPayments": "Tổng thanh toán",
+      "paidPayments": "Đã thanh toán",
+      "pendingPayments": "Chờ thanh toán",
+      "refundedPayments": "Đã hoàn tiền",
+      "canceledPayments": "Đã hủy",
+      "failedPayments": "Thất bại",
+      "recentPayments": "Thanh toán gần đây",
+      "paymentTransactions": "Giao dịch thanh toán",
+      "noPaymentsFound": "Không tìm thấy thanh toán nào",
+      "paymentId": "Mã thanh toán",
+      "paymentMethod": "Phương thức thanh toán",
+      "amount": "Số tiền",
+      "totalAmount": "Tổng tiền",
+      "status": "Trạng thái",
+      "paymentTime": "Thời gian thanh toán",
+      "isPrimary": "Chính",
+      "actions": "Hành động",
+      "viewDetails": "Xem chi tiết",
+      "deletePayment": "Xóa",
+      "restorePayment": "Khôi phục",
+      "paid": "Đã thanh toán",
+      "pending": "Chờ thanh toán",
+      "refunded": "Đã hoàn tiền",
+      "canceled": "Đã hủy",
+      "failed": "Thất bại",
+      "allStatus": "Tất cả trạng thái",
+      "filterByStatus": "Lọc theo trạng thái",
+      "searchPayments": "Tìm kiếm thanh toán...",
+      "refresh": "Làm mới",
+      "deletePaymentConfirm": "Bạn có chắc chắn muốn xóa thanh toán này không?",
+      "paymentDeletedSuccess": "Xóa thanh toán thành công",
+      "failedToDeletePayment": "Không thể xóa thanh toán",
+      "showingResults": "Hiển thị {start} đến {end} trong tổng số {total} thanh toán",
+      "yes": "Có",
+      "no": "Không"
+    },
+    "promotions": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "title": "Khuyến mãi",
+      "description": "Quản lý chương trình khuyến mãi và giảm giá",
+      "totalPromotions": "Tổng khuyến mãi",
+      "activePromotions": "Đang hoạt động",
+      "inactivePromotions": "Không hoạt động",
+      "averageDiscount": "Giảm giá trung bình",
+      "thisMonthPromotions": "Tháng này",
+      "promotionTrend": "Xu hướng",
+      "allPromotions": "Tất cả chương trình khuyến mãi",
+      "active": "Hoạt động",
+      "inactive": "Không hoạt động",
+      "avgDiscountValue": "Giá trị giảm giá trung bình",
+      "createdThisMonth": "Tạo trong tháng này",
+      "increasing": "Tăng",
+      "stable": "Ổn định",
+      "promotionList": "Danh sách khuyến mãi",
+      "noPromotionsFound": "Không tìm thấy khuyến mãi nào",
+      "id": "ID",
+      "name": "Tên",
+      "discount": "Giảm giá",
+      "period": "Thời gian",
+      "status": "Trạng thái",
+      "createdDate": "Ngày tạo",
+      "actions": "Hành động",
+      "addPromotion": "Thêm khuyến mãi",
+      "editPromotion": "Sửa khuyến mãi",
+      "deletePromotion": "Xóa",
+      "restorePromotion": "Khôi phục",
+      "refresh": "Làm mới",
+      "searchPromotions": "Tìm kiếm khuyến mãi...",
+      "filterByStatus": "Lọc theo trạng thái",
+      "allStatus": "Tất cả trạng thái",
+      "code": "Mã",
+      "discountPercent": "Giảm giá (%)",
+      "startDate": "Ngày bắt đầu",
+      "endDate": "Ngày kết thúc",
+      "activeStatus": "Hoạt động",
+      "addPromotionDescription": "Tạo chương trình khuyến mãi mới",
+      "editPromotionDescription": "Cập nhật thông tin khuyến mãi",
+      "codePlaceholder": "Nhập mã khuyến mãi",
+      "descriptionPlaceholder": "Nhập mô tả khuyến mãi",
+      "codeRequired": "Mã khuyến mãi là bắt buộc",
+      "invalidDiscountPercent": "Giảm giá phải từ 0 đến 100",
+      "invalidDateRange": "Ngày kết thúc phải sau ngày bắt đầu",
+      "cancel": "Hủy",
+      "saving": "Đang lưu...",
+      "createPromotion": "Tạo khuyến mãi",
+      "updatePromotion": "Cập nhật khuyến mãi",
+      "promotionCreatedSuccess": "Tạo khuyến mãi thành công",
+      "promotionUpdatedSuccess": "Cập nhật khuyến mãi thành công",
+      "promotionDeletedSuccess": "Xóa khuyến mãi thành công",
+      "promotionRestoredSuccess": "Khôi phục khuyến mãi thành công",
+      "deletePromotionConfirm": "Bạn có chắc chắn muốn xóa khuyến mãi này không?",
+      "restorePromotionConfirm": "Bạn có chắc chắn muốn khôi phục khuyến mãi này không?"
+    },
+    "files": {
+      "ACTIVE": "Hoạt động",
+      "INACTIVE": "Không hoạt động",
+      "title": "Quản lý tệp tin",
+      "description": "Quản lý tệp tin đã tải lên",
+      "uploadFile": "Tải lên tệp tin",
+      "fileName": "Tên tệp tin",
+      "fileSize": "Kích thước tệp tin",
+      "fileType": "Loại tệp tin",
+      "uploadDate": "Ngày tải lên",
+      "downloadFile": "Tải xuống tệp tin"
+    },
+    "chat": {
+      "title": "Quản lý Chat",
+      "description": "Quản lý cuộc trò chuyện và tin nhắn với khách hàng",
+      "refresh": "Làm mới",
+      "realTime": "Thời gian thực",
+      "offline": "Ngoại tuyến",
+      "searchPlaceholder": "Tìm kiếm cuộc trò chuyện...",
+      "connected": "Đã kết nối",
+      "disconnected": "Mất kết nối",
+      "conversations": "cuộc trò chuyện",
+      "noConversations": "Chưa có cuộc trò chuyện nào",
+      "noConversationsDescription": "Cuộc trò chuyện sẽ xuất hiện khi khách hàng gửi tin nhắn",
+      "selectConversation": "Chọn một cuộc trò chuyện",
+      "selectConversationDescription": "Chọn cuộc trò chuyện từ danh sách bên trái để bắt đầu",
+      "noMessages": "Chưa có tin nhắn nào",
+      "noMessagesDescription": "Bắt đầu cuộc trò chuyện bằng cách gửi tin nhắn đầu tiên",
+      "messagePlaceholder": "Nhập tin nhắn...",
+      "groupChat": "Nhóm chat",
+      "directMessage": "Tin nhắn trực tiếp",
+      "members": "thành viên",
+      "unknownCustomer": "Khách hàng không rõ",
+      "unknown": "Không rõ",
+      "admin": "Quản trị viên",
+      "customer": "Khách hàng",
+      "websocketConnected": "Kết nối thời gian thực thành công!",
+      "websocketDisconnected": "Mất kết nối thời gian thực",
+      "websocketNotConnected": "WebSocket chưa kết nối",
+      "websocketError": "Lỗi kết nối thời gian thực",
+      "httpFallbackNotImplemented": "HTTP API chưa được triển khai",
+      "sendMessageError": "Lỗi khi gửi tin nhắn",
+      "messageDeleted": "Đã xóa tin nhắn!",
+      "deleteMessageError": "Lỗi khi xóa tin nhắn",
+      "switchedToWebSocket": "Chuyển sang chế độ WebSocket",
+      "switchedToHttp": "Chuyển sang chế độ HTTP",
+      "loadingConversations": "Đang tải cuộc trò chuyện...",
+      "loadingMessages": "Đang tải tin nhắn...",
+      "conversationLoadError": "Lỗi khi tải cuộc trò chuyện",
+      "messagesLoadError": "Lỗi khi tải tin nhắn",
+      "searchError": "Lỗi khi tìm kiếm",
+      "connectionStatus": "Trạng thái kết nối",
+      "online": "Trực tuyến",
+      "typing": "Đang nhập...",
+      "lastSeen": "Hoạt động lần cuối",
+      "messageStatus": {
+        "sending": "Đang gửi",
+        "sent": "Đã gửi",
+        "delivered": "Đã nhận",
+        "read": "Đã đọc",
+        "failed": "Gửi thất bại"
+      },
+      "actions": {
+        "reply": "Trả lời",
+        "forward": "Chuyển tiếp",
+        "delete": "Xóa",
+        "edit": "Chỉnh sửa",
+        "copy": "Sao chép",
+        "quote": "Trích dẫn"
+      },
+      "notifications": {
+        "newMessage": "Tin nhắn mới từ {name}",
+        "messageDeleted": "Tin nhắn đã được xóa",
+        "conversationCreated": "Cuộc trò chuyện mới đã được tạo",
+        "userJoined": "{name} đã tham gia cuộc trò chuyện",
+        "userLeft": "{name} đã rời khỏi cuộc trò chuyện"
+      },
+      "createConversation": "Tạo cuộc trò chuyện",
+      "selectConversationFirst": "Chọn cuộc trò chuyện để bắt đầu...",
+      "selectConversationToStart": "Chọn cuộc trò chuyện để bắt đầu nhắn tin",
+      "chatWith": "Đang chat với",
+      "messageSentWebSocket": "Tin nhắn đã gửi qua WebSocket!",
+      "messageDeletedWebSocket": "Đã xóa tin nhắn qua WebSocket!",
+      "confirmDeleteMessage": "Bạn có chắc chắn muốn xóa tin nhắn này?",
+      "creatingConversation": "Đang tạo cuộc trò chuyện...",
+      "newConversation": "Cuộc trò chuyện mới từ",
+      "messagesRefreshed": "Tin nhắn đã được làm mới",
+      "refreshMessagesError": "Lỗi khi làm mới tin nhắn"
+    },
+    "common": {
+      "na": "Không có",
+      "refresh": "Làm mới",
+      "add": "Thêm",
+      "edit": "Sửa",
+      "delete": "Xóa",
+      "save": "Lưu",
+      "cancel": "Hủy",
+      "search": "Tìm kiếm",
+      "filter": "Lọc",
+      "export": "Xuất",
+      "import": "Nhập",
+      "actions": "Hành động",
+      "status": "Trạng thái",
+      "active": "Hoạt động",
+      "inactive": "Không hoạt động",
+      "loading": "Đang tải...",
+      "noData": "Không có dữ liệu",
+      "confirm": "Xác nhận",
+      "close": "Đóng",
+      "view": "Xem",
+      "update": "Cập nhật",
+      "create": "Tạo",
+      "remove": "Xóa bỏ",
+      "restore": "Khôi phục",
+      "duplicate": "Nhân bản",
+      "archive": "Lưu trữ",
+      "publish": "Xuất bản",
+      "unpublish": "Hủy xuất bản",
+      "enable": "Kích hoạt",
+      "disable": "Vô hiệu hóa",
+      "yes": "Có",
+      "no": "Không",
+      "success": "Thành công",
+      "error": "Lỗi",
+      "warning": "Cảnh báo",
+      "info": "Thông tin",
+      "required": "Bắt buộc",
+      "optional": "Tùy chọn",
+      "selectAll": "Chọn tất cả",
+      "deselectAll": "Bỏ chọn tất cả",
+      "bulkActions": "Hành động hàng loạt",
+      "itemsSelected": "mục đã chọn",
+      "page": "Trang",
+      "of": "của",
+      "showing": "Hiển thị",
+      "to": "đến",
+      "entries": "mục",
+      "previous": "Trước",
+      "next": "Tiếp",
+      "first": "Đầu",
+      "last": "Cuối"
+    },
+    "messages": {
+      "deleteConfirm": "Bạn có chắc chắn muốn xóa mục này không?",
+      "deleteSuccess": "Xóa mục thành công",
+      "deleteError": "Không thể xóa mục",
+      "saveSuccess": "Lưu mục thành công",
+      "saveError": "Không thể lưu mục",
+      "updateSuccess": "Cập nhật mục thành công",
+      "updateError": "Không thể cập nhật mục",
+      "createSuccess": "Tạo mục thành công",
+      "createError": "Không thể tạo mục",
+      "restoreSuccess": "Khôi phục mục thành công",
+      "restoreError": "Không thể khôi phục mục",
+      "noItemsFound": "Không tìm thấy mục nào",
+      "loadingData": "Đang tải dữ liệu...",
+      "serverError": "Đã xảy ra lỗi máy chủ",
+      "networkError": "Đã xảy ra lỗi mạng",
+      "validationError": "Vui lòng kiểm tra dữ liệu nhập",
+      "permissionDenied": "Không có quyền truy cập",
+      "sessionExpired": "Phiên đã hết hạn, vui lòng đăng nhập lại"
+    }
+  }
+}
